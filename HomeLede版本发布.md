@@ -5,13 +5,19 @@
 ## 主版本：适用于x86_64软路由
 
 + 正式发布（Release）：v2020.07.18 （内核v5.4.50）
-+ 开发阶段性版本（Snapshot）：v2020.08.07 （提供v4.19.134与v5.4.56两个内核版本）
++ 开发阶段性版本（Snapshot）：v2020.08.15 （内核v5.4.56）
 
 ## 下载位置
 
 ### 正式版及开发阶段性版本
 
 Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscKk
+
+**v2020.08.15测试版**
+
+百度网盘：https://pan.baidu.com/s/1ejnMx7n4bha80n6PorVhVg 提取码：9krd 
+
+天翼云盘：https://cloud.189.cn/t/3Ijiuiv6rume  访问码:3sdj
 
 **v2020.08.07测试版**
 
@@ -77,3 +83,5 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 
 软件做了一点精简，添加了微信推送网易云音乐，保留了docker，自己需要重度应用的用docker吧。基本功能面向家庭科学上网使用
 https://drive.google.com/drive/folders/1lqvoaW_LlvwcVP07k75RQ8vyubFZf9M_?usp=sharing
+
+##### 如果您编译了适用于其他设备的版本，并且乐于分享，请联系我们。

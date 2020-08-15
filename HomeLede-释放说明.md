@@ -2,11 +2,31 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
+### v2020.08.15（测试版）
+
+本次释放基于v5.4.56内核版本
+
++ **提供私有软件源服务器解决方案，实现自动化软件安装**（[介绍请点击这里](./HomeLede-%E5%BC%80%E7%AE%B1-%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C-%E5%AE%89%E8%A3%85%E8%BD%AF%E4%BB%B6-%E9%80%9A%E8%BF%87%E7%A7%81%E6%9C%89%E8%BD%AF%E4%BB%B6%E6%BA%90%E6%9C%8D%E5%8A%A1%E5%99%A8))
+
+#### 内置组件
+
++ luci-app-passwall 升级至 3.9-xiaoqingfengMod-37 2020.08.13（Lienol已经将Passwall等等一系列软件源转送至xiaorouji维护）
+  修正了kcptun、trojan-go等等缺陷，支持v2ray VLESS协议
++ OpenClash升级至v0.39-7
+  升级Dashboard，升级三种内核，支持混合模式
+
+#### 软件包
+
++ luci-app-ssr-plus 同步至2020.08.14最新
+
++ luci-app-diskman 升级至 v0.2.10
++ luci-app-zerotier 升级至1.0-20
+
 ### v2020.08.07（测试版）
 
 - k5分支内核升级至5.4.56
 
-- 发布原创端口转发工具HomeRedirect，解决NAT环回问题。[介绍看这里](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91)
+- **发布原创端口转发工具HomeRedirect，解决NAT环回问题。**[介绍看这里](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91)
 
 - 本次提供两个版本
   - 基于v5.4.56内核版本（对应k5分支）
