@@ -2,40 +2,21 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
-### v2020.08.15（测试版）
+### v2020.09.05
 
-本次释放基于v5.4.56内核版本
+内核升级至v5.4.61
 
 + **提供私有软件源服务器解决方案，实现自动化软件安装**（[介绍请点击这里](./HomeLede-%E5%BC%80%E7%AE%B1-%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C-%E5%AE%89%E8%A3%85%E8%BD%AF%E4%BB%B6-%E9%80%9A%E8%BF%87%E7%A7%81%E6%9C%89%E8%BD%AF%E4%BB%B6%E6%BA%90%E6%9C%8D%E5%8A%A1%E5%99%A8))
++ **发布原创端口转发工具HomeRedirect，解决NAT环回问题。**[介绍看这里](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91)
 
 #### 内置组件
 
-+ luci-app-passwall 升级至 3.9-xiaoqingfengMod-37 2020.08.13（Lienol已经将Passwall等等一系列软件源转送至xiaorouji维护）
-  修正了kcptun、trojan-go等等缺陷，支持v2ray VLESS协议
-+ OpenClash升级至v0.39-7
-  升级Dashboard，升级三种内核，支持混合模式
-
-#### 软件包
-
-+ luci-app-ssr-plus 同步至2020.08.14最新
-
-+ luci-app-diskman 升级至 v0.2.10
-+ luci-app-zerotier 升级至1.0-20
-
-### v2020.08.07（测试版）
-
-- k5分支内核升级至5.4.56
-
-- **发布原创端口转发工具HomeRedirect，解决NAT环回问题。**[介绍看这里](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91)
-
-- 本次提供两个版本
-  - 基于v5.4.56内核版本（对应k5分支）
-  - 基于v4.9.134内核版本（对应master分支）
-
-两个版本除内核外，软件配置完全相同，部分包版本略有差异。
-
-#### 内置组件
-
++ luci-app-passwall 升级至 3.9-xiaoqingfengMod-54 2020.09.05（Lienol已经将Passwall等等一系列软件源转送至xiaorouji维护）
+  - 提供HomeLede内置DNS方案集成，免配置DNS直接使用
+  - 修正了kcptun、trojan-go等等缺陷，支持v2ray VLESS协议
+  - 支持Server模式
++ OpenClash升级至v0.39-8
+  - 升级Dashboard，升级三种内核，支持混合模式
 + vlmcsd 升级至 svn1113-65228e5（这是干嘛的？[看这里](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-VLMCSD)）
 + passwall 升级至 xiaoqingfengMod-30-20200806
 + openclash 升级至 v0.39.6-beta
@@ -61,6 +42,10 @@
 + luci-app-ssr-plus 升级至 08.06
 + luci-theme-edge 升级至 1.8-20200725
 + 新增主题luci-theme-argon（背景图片随Bing每日更换）
++ luci-app-ssr-plus 同步至2020.09.05最新
++ luci-app-diskman 升级至 v0.2.10
++ luci-app-zerotier 升级至1.0-20
+
 
 ### v2020.07.24（测试版）
 
