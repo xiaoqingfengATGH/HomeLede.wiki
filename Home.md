@@ -15,6 +15,7 @@ HomeLede基于Openwrt构建，吸收社区中众多开源作者的作品，同�
 ## 固件内置功能
 + 支持UPnP（为BT、EMULE，家用摄像头、XBOX、PS4提供支持）
 + 支持CIFS文件共享协议（路由直接挂载NAS、Samba、Windows文件夹，通过cifs.mount实现，提供图形化挂载工具）
++ 提供私有软件服务器，实现软件全自动安装
 + 支持自动挂载空闲分区、U盘以及自动向局域网内部共享（通过Samba实现）
 + 支持单线/多线并发多拨（提升上行带宽，提高从因特网获取家庭文件速度）
 + 支持多拨负载均衡
@@ -29,10 +30,10 @@ HomeLede基于Openwrt构建，吸收社区中众多开源作者的作品，同�
 + 预置OpenVMTools（优化在虚拟化环境中运行速度）
 + 支持网络访问管控（基于MAC黑白名单，按访问网站地址，按时间段控制）
 + 提供Aria2下载工具（远程或者本地下载普通链接，磁力链，BT等全部主流格式，挂载NAS后可直接下载到NAS）
-+ 提供视觉效果较好的原创主题infinityfreedom
++ 提供暗黑风格的原创主题infinityfreedom
 
 ## 固件最新版本 
-v2020.07.18
+v2020.09.05
 
 ## 获取版本
 [版本发布地址合集](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83)
