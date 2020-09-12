@@ -32,7 +32,7 @@ OpenWrt确实有官方软件包源，但由于OpenWrt碎片化比较严重（多
 
 ### 设置HomeLede私有软件源服务器
 
-HomeLede固件随机带的软件包中，已经内置了私有软件服务器。软件服务器名称为“HomeLedeRepoServer”，如下图。为避免不必要的问题，请将固件软件包解压后放置到一个全英文目录下。
+HomeLede固件随机带的软件包中【固件下载根目录，名称为***SoftPkgs.zip***】，已经内置了私有软件服务器。软件服务器名称为“HomeLedeRepoServer”，如下图。为避免不必要的问题，请将固件软件包解压后放置到一个全英文目录下。
 
 ![](./opencase/repoServer/01.UnpackServer.png)
 
