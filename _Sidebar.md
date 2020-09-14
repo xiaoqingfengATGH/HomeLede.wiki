@@ -7,6 +7,7 @@
 		* [手动](./HomeLede-%E5%BC%80%E7%AE%B1-%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C-%E5%AE%89%E8%A3%85%E8%BD%AF%E4%BB%B6)
 	* [无法上网怎么查](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E6%97%A0%E6%B3%95%E4%B8%8A%E7%BD%91%E6%8E%92%E6%9F%A5%E5%AE%9D%E5%85%B8)
 * [常见问题](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+* [重刷备份恢复配置](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E9%87%8D%E5%88%B7%E5%9B%BA%E4%BB%B6-%E9%85%8D%E7%BD%AE%E5%A4%87%E4%BB%BD%E8%BF%98%E5%8E%9F%E6%8C%87%E5%8D%97)
 
 ## 安装部署
 * [Esxi虚拟化+硬盘扩容](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1-%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C-%E4%BD%BF%E7%94%A8Esxi%E8%99%9A%E6%8B%9F%E5%8C%96%E9%83%A8%E7%BD%B2)
