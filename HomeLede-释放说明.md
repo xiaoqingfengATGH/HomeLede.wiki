@@ -2,6 +2,32 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
+### v2020.10.01 测试版
+
+内核升级至v5.4.68
+
++ 允许通过Web界面刷机
++ 调整smartdns内置dns列表顺序
++ 分流软件升级
+  - Passwall 3.9-64-xiaoqingfengMod-20200925
+  - HomeClash 0.40.6-xiaoqingfengMod
+  - SSR Plus 180-8
++ 分流软件底层组件
+  - v2ray v4.29.0
+  - trojan-plus 10.0.3
+  - trojan-go:0.8.2
++ dnsmasq-china-list：全部使用smartdns国内组解析
+
+#### 内置组件
+ - docker-ce  19.03.13-1
+ - UnblockNeteaseMusicGo 0.2.5
+ - WiredGuard 1.0.20200908
+ - frp 0.34.0
+ - smartdns Relese31-20200910
+
+#### 软件包
+ - 增加京东签到 luci-app-jd-dailybonus
+
 ### v2020.09.05
 
 内核升级至v5.4.61
