@@ -1,4 +1,4 @@
-本版本中，将Passwall替换为了Clash，并基于OpenClash定制了图形化界面HomeClash。
+0527版本之后，固件将内置Clash及Passwall两种分流软件。固件基于OpenClash定制了图形化界面HomeClash。
 ![](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/FastClash/1.jpg)
 HomeClash提供了全新的分流规则HomeClash规则集，包含两类13组规则。
 规则简介请见：https://github.com/xiaoqingfengATGH/homeclash/wiki/HomeClash%E8%A7%84%E5%88%99%E4%BB%8B%E7%BB%8D
@@ -15,7 +15,7 @@ HomeClash提供了全新的分流规则HomeClash规则集，包含两类13组规
 ![](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/FastClash/4.jpg)
 刚添加的服务器会出现在“服务器节点配置”列表中，“服务器延迟”列会显示各个服务器ping延迟数据。
 ![](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/FastClash/5.jpg)
-3. 找到页面最上方（仍旧是“服务器与策略组管理”标签页），“一键生成配置文件”选择“启用”，“选择配置文件模板”选择“HomeClash规则”。
+3. 找到页面最上方（仍旧是“服务器与策略组管理”标签页），“一键生成配置文件”选择“启用”，“选择配置文件模板”选择“lieh1规则”。
 ![](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/FastClash/6.jpg)
 找到页面最下方，点击最右侧“应用配置”按钮。
 ![](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/FastClash/7.jpg)
