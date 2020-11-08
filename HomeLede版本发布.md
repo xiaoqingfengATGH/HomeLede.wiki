@@ -15,7 +15,7 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 
 #### 测试版
 
-**HomeLede2020.10.01**（内核：5.4.68）
+**HomeLede2020.11.08**（内核：5.4.72）
 
 百度网盘：https://pan.baidu.com/s/1Di-KriDjtVgx93sAcuMWTQ 提取码：91f5 
 
