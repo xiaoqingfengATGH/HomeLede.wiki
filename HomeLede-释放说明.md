@@ -2,6 +2,25 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
+### v2020.11.08 测试版
+
+内核升级至v5.4.72
+
++ 调整dnscrypt-proxy内置海外组DNS，增加两组使用DNSCrypt协议（基于UDP）服务器
++ 调整PSW中直连/代理列表内容，DNS全部直连
++ DNS组件升级
+  - AdGuardHome 升级至 v0.104.0
++ 分流软件升级
+  - Passwall 3.9-73-xiaoqingfengMod-20201012 更新内置列表chnroute,chnlist,gfwlist
+  - HomeClash 0.40.14-beta-xiaoqingfengMod 修复了Log页面链接错误
+  - SSR Plus 180-10
++ 分流软件底层组件
+  - v2ray v4.32.1
+  - kcptun: v20201010
+
++ 内置软件
+  - vmware tools 升级至 11.2.0 解决内存泄露问题
+
 ### v2020.10.01 测试版
 
 内核升级至v5.4.68
