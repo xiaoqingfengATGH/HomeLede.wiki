@@ -14,18 +14,17 @@
 Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscKk
 
 #### 测试版
+**HomeLede2020.12.01**（内核：5.4.79）
+
+百度网盘：https://pan.baidu.com/s/1PvGCl3zZs0WY2UTI7Zuwaw 提取码：yor6 
+
+天翼云盘：https://cloud.189.cn/t/NnURVryuiYVj 访问码:a4bf
 
 **HomeLede2020.11.08**（内核：5.4.72）
 
 百度网盘：https://pan.baidu.com/s/1Di-KriDjtVgx93sAcuMWTQ 提取码：91f5 
 
 天翼云盘：https://cloud.189.cn/t/Jf22YrFzqaYf 访问码:cid2
-
-**HomeLede2020.10.01**（内核：5.4.68）
-
-百度网盘：https://pan.baidu.com/s/1MUk_fo-cdJKgcDfUkxUMXw 提取码：fy9p
-
-天翼云盘：https://cloud.189.cn/t/MZbYbeU7Z3aa 访问码:vmn5
 
 ### 正式版本
 **HomeLede2020.09.05**（内核：5.4.61）
