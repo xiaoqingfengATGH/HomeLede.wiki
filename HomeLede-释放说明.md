@@ -2,6 +2,28 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
+### v2020.12.01 测试版
+
+内核升级至v5.4.79
+
++ DNS组件升级
+  - AdGuardHome 升级至 v0.104.3
+  - chinadns-ng : 升级至 1.0-beta.23-1-xiaoqingfengMod
+
++ 分流软件升级
+  - Passwall bump to 3.9-76-xiaoqingfengMod-20201129 支持xray
+  - HomeClash 0.41.06-beta-xiaoqingfengMod
+  - SSR Plus 2020.11.28
+
++ 内置组件
+  - luci-lib-docker : 升级至 2020.7.12
+  - luci-app-dockerman : 升级至 2020.11.24
+  - miniupnpd : 升级至 2.2.0-2
+
++ 软件包
+  - luci-app-jd-dailybonus : 升级至 2020.11.29
+  - luci-app-serverchan : 升级至 1.80-8
+
 ### v2020.11.08 测试版
 
 内核升级至v5.4.72
