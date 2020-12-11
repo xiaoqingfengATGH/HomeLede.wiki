@@ -25,7 +25,7 @@
 * 分流旅游
 	* [Clash快开指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BF%AB%E9%80%9FClash%E5%BC%80%E5%90%AF%E8%AF%B4%E6%98%8E)
 	* [Clash不同模式下DNS的行为](https://github.com/xiaoqingfengATGH/HomeLede/wiki/Clash%E4%B8%8D%E5%90%8C%E8%BF%90%E8%A1%8C%E6%A8%A1%E5%BC%8F%E4%B8%8BDNS%E7%9A%84%E8%A1%8C%E4%B8%BA)
-* [DNS套件里有啥](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-20200527-DNS%E6%96%B9%E6%A1%88%E8%AF%B4%E6%98%8E)
+* [DNS套件里有啥](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-DNS%E6%96%B9%E6%A1%88%E8%AF%B4%E6%98%8E)
 	* [去广告-AdGuardHome指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-DNS-AdGuardHome)
 * 魔盒
   * [端口转发](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91)
