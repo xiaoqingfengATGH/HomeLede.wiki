@@ -6,6 +6,8 @@
 
 内核升级至v5.4.79，内置分区扩充至2G。
 
+软路由建议内存容量:2G
+
 + 允许通过Web界面刷机
 + 调整smartdns内置dns列表顺序
 + 调整dnscrypt-proxy内置海外组DNS
