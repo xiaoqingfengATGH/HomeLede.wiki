@@ -2,72 +2,49 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
-### v2020.12.01 测试版
+### v2020.12.13 特别版
 
 内核升级至v5.4.79
 
++ 允许通过Web界面刷机
++ 调整smartdns内置dns列表顺序
++ 调整dnscrypt-proxy内置海外组DNS
++ 调整PSW中直连/代理列表内容，海外DNS全部代理
++ dnsmasq-china-list：全部使用smartdns国内组解析
 + DNS组件升级
   - AdGuardHome 升级至 v0.104.3
   - chinadns-ng : 升级至 1.0-beta.23-1-xiaoqingfengMod
 
 + 分流软件升级
-  - Passwall bump to 3.9-76-xiaoqingfengMod-20201129 支持xray
-  - HomeClash 0.41.06-beta-xiaoqingfengMod
-  - SSR Plus 2020.11.28
+  - 增加Beam(Docker) 1.0
+  - Passwall bump to 4-3-xiaoqingfengMod-20201211 支持xray
+  - HomeClash 0.41.08-beta-xiaoqingfengMod
+  - SSR Plus 2020.12.12
+
++ 分流软件底层组件
+  - Xray： v1.1.3
+  - v2ray v4.33.0
+  - kcptun: v20201010
+  - Trojan-Go:0.8.2
+  - Kcptun: 20201126-1
+  - Brook: 20210101 
 
 + 内置组件
+  - homeredirect : 升级至 1.1
   - luci-lib-docker : 升级至 2020.7.12
   - luci-app-dockerman : 升级至 2020.11.24
   - miniupnpd : 升级至 2.2.0-2
-
-+ 软件包
-  - luci-app-jd-dailybonus : 升级至 2020.11.29
-  - luci-app-serverchan : 升级至 1.80-8
-
-### v2020.11.08 测试版
-
-内核升级至v5.4.72
-
-+ 调整dnscrypt-proxy内置海外组DNS，增加两组使用DNSCrypt协议（基于UDP）服务器
-+ 调整PSW中直连/代理列表内容，DNS全部直连
-+ DNS组件升级
-  - AdGuardHome 升级至 v0.104.0
-+ 分流软件升级
-  - Passwall 3.9-73-xiaoqingfengMod-20201012 更新内置列表chnroute,chnlist,gfwlist
-  - HomeClash 0.40.14-beta-xiaoqingfengMod 修复了Log页面链接错误
-  - SSR Plus 180-10
-+ 分流软件底层组件
-  - v2ray v4.32.1
-  - kcptun: v20201010
-
-+ 内置软件
+  - docker-ce : 升级至 19.03.13-5
+  - base-files : bump to 240
+  - UnblockNeteaseMusicGo 0.2.5
+  - WiredGuard 1.0.20200908
+  - frp 0.34.3
+  - smartdns Relese31-20200910
   - vmware tools 升级至 11.2.0 解决内存泄露问题
 
-### v2020.10.01 测试版
-
-内核升级至v5.4.68
-
-+ 允许通过Web界面刷机
-+ 调整smartdns内置dns列表顺序
-+ 分流软件升级
-  - Passwall 3.9-64-xiaoqingfengMod-20200925
-  - HomeClash 0.40.6-xiaoqingfengMod
-  - SSR Plus 180-8
-+ 分流软件底层组件
-  - v2ray v4.29.0
-  - trojan-plus 10.0.3
-  - trojan-go:0.8.2
-+ dnsmasq-china-list：全部使用smartdns国内组解析
-
-#### 内置组件
- - docker-ce  19.03.13-1
- - UnblockNeteaseMusicGo 0.2.5
- - WiredGuard 1.0.20200908
- - frp 0.34.0
- - smartdns Relese31-20200910
-
-#### 软件包
- - 增加京东签到 luci-app-jd-dailybonus
++ 软件包
+  - luci-app-jd-dailybonus（京东签到） : 升级至 2020.11.29
+  - luci-app-serverchan : 升级至 1.80-8
 
 ### v2020.09.05
 
