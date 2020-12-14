@@ -38,3 +38,4 @@
 * [电报群](https://t.me/t_homelede)
 * [QQ群1：1030484865](https://jq.qq.com/?_wv=1027&k=PtlQp9Z9)
 * [QQ群2：807741215](https://jq.qq.com/?_wv=1027&k=z9phzgtx)
+* [QQ群3：1001944162(https://jq.qq.com/?_wv=1027&k=gEADVcI5)
