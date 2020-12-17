@@ -58,5 +58,5 @@
 
 - Clash
 
-  [点这里参考Clash快速开启指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-20200527-Clash%E9%A2%84%E8%A7%88%E7%89%88--%E5%BF%AB%E9%80%9FClash%E5%BC%80%E5%90%AF%E8%AF%B4%E6%98%8E)
+  [点这里参考Clash快速开启指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BF%AB%E9%80%9FClash%E5%BC%80%E5%90%AF%E8%AF%B4%E6%98%8E)
 
