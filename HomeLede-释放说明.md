@@ -2,12 +2,16 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
-### v2020.12.13 特别版
+### v2020.12.24 特别版
 
-内核升级至v5.4.79，内置分区扩充至2G。
+内核升级至v5.4.84，内置分区扩充至2G。
 
 软路由建议内存容量:2G
 
++ Beam默认集成至PSW，PSW默认启动，0配置上网。
++ 为HomeClash内置Beam配置，启用Clash即可使用。**PSW、HomeClash不可以同时开启，如果使用HomeClash，请一定关闭PSW之后再使用**
++ Docker限制每个容器默认日志容量至10M，避免长时间运行容器占满硬盘。[手动清理方法请参考FAQ](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9B%BA%E4%BB%B6%E4%B8%80%E9%87%8D%E5%90%AF%E5%90%84%E7%A7%8D%E9%85%8D%E7%BD%AE%E5%B0%B1%E6%81%A2%E5%A4%8D%E9%85%8D%E7%BD%AE%E9%83%BD%E4%BF%9D%E5%AD%98%E4%B8%8D%E4%B8%8A)
++ 默认禁用SFE（如果SFE在您的环境运行向来稳定，可按需开启）
 + 允许通过Web界面刷机
 + 调整smartdns内置dns列表顺序
 + 调整dnscrypt-proxy内置海外组DNS
@@ -19,12 +23,12 @@
 
 + 分流软件升级
   - 增加Beam(Docker) 1.0
-  - Passwall bump to 4-3-xiaoqingfengMod-20201211 支持xray
-  - HomeClash 0.41.08-beta-xiaoqingfengMod
-  - SSR Plus 2020.12.12
+  - Passwall 升级至 4-4-xiaoqingfengMod-20201221 支持xray
+  - HomeClash 升级至 v0.41.13-beta-xiaoqingfengMod
+  - SSR Plus 升级至 2020.12.21
 
 + 分流软件底层组件
-  - Xray： v1.1.3
+  - Xray： v1.1.4
   - v2ray v4.33.0
   - kcptun: v20201010
   - Trojan-Go:0.8.2
@@ -33,16 +37,17 @@
 
 + 内置组件
   - homeredirect : 升级至 1.1
+  - infinityfreedom主题：升级至1.5
   - luci-lib-docker : 升级至 2020.7.12
   - luci-app-dockerman : 升级至 2020.11.24
   - miniupnpd : 升级至 2.2.0-2
   - docker-ce : 升级至 19.03.13-5
-  - base-files : bump to 240
-  - UnblockNeteaseMusicGo 0.2.5
-  - WiredGuard 1.0.20200908
-  - frp 0.34.3
-  - smartdns Relese31-20200910
-  - vmware tools 升级至 11.2.0 解决内存泄露问题
+  - base-files : 升级至 240
+  - UnblockNeteaseMusicGo : 升级至 0.2.5
+  - WiredGuard : 升级至 1.0.20200908
+  - frp : 升级至 0.34.3
+  - smartdns : 升级至 Relese31-20200910
+  - vmware tools : 升级至 11.2.0 解决内存泄露问题
 
 + 软件包
   - luci-app-jd-dailybonus（京东签到） : 升级至 2020.11.29
