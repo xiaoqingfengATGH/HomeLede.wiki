@@ -11,6 +11,7 @@
 
 ## 安装部署
 * [Esxi虚拟化+硬盘扩容](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1-%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C-%E4%BD%BF%E7%94%A8Esxi%E8%99%9A%E6%8B%9F%E5%8C%96%E9%83%A8%E7%BD%B2)
+* [PVE+LXC](https://www.right.com.cn/forum/thread-4053183-1-1.html)
 
 ## 版本一览
 
