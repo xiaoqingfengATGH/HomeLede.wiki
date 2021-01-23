@@ -2,9 +2,9 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
-### v2020.12.24 特别版
+### v2021.01.23 特别版
 
-内核升级至v5.4.84，内置分区扩充至2G。
+内核升级至v5.4.91，内置分区扩充至2G。
 
 软路由建议内存容量:2G
 
@@ -23,24 +23,24 @@
 
 + 分流软件升级
   - 增加Beam(Docker) 1.0
-  - Passwall 升级至 4-4-xiaoqingfengMod-20201221 支持xray
-  - HomeClash 升级至 v0.41.13-beta-xiaoqingfengMod
-  - SSR Plus 升级至 2020.12.21
+  - Passwall 升级至 4-9-xiaoqingfengMod 支持xray
+  - HomeClash 升级至 0.41.14-beta-xiaoqingfengMod
+  - SSR Plus 升级至 2021.01.21
 
 + 分流软件底层组件
-  - Xray： v1.1.4
-  - v2ray v4.33.0
-  - kcptun: v20201010
+  - Xray： v1.2.2
+  - v2ray 不再集成
+  - kcptun: 20210103-1
   - Trojan-Go:0.8.2
   - Kcptun: 20201126-1
-  - Brook: 20210101 
+  - Brook: 20210101
 
 + 内置组件
   - homeredirect : 升级至 1.1
   - infinityfreedom主题：升级至1.5
   - luci-lib-docker : 升级至 2020.7.12
   - luci-app-dockerman : 升级至 2020.11.24
-  - miniupnpd : 升级至 2.2.0-2
+  - miniupnpd : 升级至 2.2.1-1
   - docker-ce : 升级至 19.03.13-5
   - base-files : 升级至 240
   - UnblockNeteaseMusicGo : 升级至 0.2.5
@@ -48,10 +48,18 @@
   - frp : 升级至 0.34.3
   - smartdns : 升级至 Relese31-20200910
   - vmware tools : 升级至 11.2.0 解决内存泄露问题
+  - dnsmasq ：升级至 2.82-10
+  - dropbear ：升级至 2020.81-2
+  - umdns ：升级至 4 2020-10-26
+  - uhttpd ：升级至 3 2020-11-23
+  - ppp ： 升级至 6 2020-10-03 支持并发多拨
+  - lldpd : 升级至 1.0.7-1
+  - hostapd : 升级至 22 2020-06-08
 
 + 软件包
-  - luci-app-jd-dailybonus（京东签到） : 升级至 2020.11.29
+  - luci-app-jd-dailybonus（京东签到） : 升级至 1.0.0-20210120
   - luci-app-serverchan : 升级至 1.80-8
+  - luci-app-uugamebooster ： 新增包 1.0-8
 
 ### v2020.09.05
 
