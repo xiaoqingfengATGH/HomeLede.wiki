@@ -2,9 +2,9 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
-### v2021.01.23 特别版
+### v2021.02.14 特别版
 
-内核升级至v5.4.91，内置分区扩充至2G。
+内核升级至v5.4.95，内置分区扩充至2G。
 
 软路由建议内存容量:2G
 
@@ -17,36 +17,37 @@
 + 调整dnscrypt-proxy内置海外组DNS
 + 调整PSW中直连/代理列表内容，海外DNS全部代理
 + dnsmasq-china-list：全部使用smartdns国内组解析
++ 内置京东签到： luci-app-jd-dailybonus : 1.0.3-20210125
+
 + DNS组件升级
-  - AdGuardHome 升级至 v0.104.3
-  - chinadns-ng : 升级至 1.0-beta.23-1-xiaoqingfengMod
+  - AdGuardHome 升级至 v0.105
+  - chinadns-ng : 升级至 1.0-beta.24-1-xiaoqingfengMod
 
 + 分流软件升级
   - 增加Beam(Docker) 1.0
-  - Passwall 升级至 4-9-xiaoqingfengMod 支持xray
+  - Passwall 升级至 4-15-20210213-xiaoqingfengMod
   - HomeClash 升级至 0.41.14-beta-xiaoqingfengMod
-  - SSR Plus 升级至 2021.01.21
+  - SSR Plus 升级至 2021.02.12
 
 + 分流软件底层组件
-  - Xray： v1.2.2
+  - Xray： v1.3.0
   - v2ray 不再集成
   - kcptun: 20210103-1
   - Trojan-Go:0.8.2
-  - Kcptun: 20201126-1
   - Brook: 20210101
 
 + 内置组件
-  - homeredirect : 升级至 1.1
+  - homeredirect : 升级至 1.2
   - infinityfreedom主题：升级至1.5
   - luci-lib-docker : 升级至 2020.7.12
   - luci-app-dockerman : 升级至 2020.11.24
   - miniupnpd : 升级至 2.2.1-1
-  - docker-ce : 升级至 19.03.13-5
+  - dockerd : 升级至 20.10.2-2
   - base-files : 升级至 240
   - UnblockNeteaseMusicGo : 升级至 0.2.5
   - WiredGuard : 升级至 1.0.20200908
   - frp : 升级至 0.34.3
-  - smartdns : 升级至 Relese31-20200910
+  - smartdns : 升级至 Release33-20210131-xiaoqingfengMod
   - vmware tools : 升级至 11.2.0 解决内存泄露问题
   - dnsmasq ：升级至 2.82-10
   - dropbear ：升级至 2020.81-2
@@ -55,11 +56,20 @@
   - ppp ： 升级至 6 2020-10-03 支持并发多拨
   - lldpd : 升级至 1.0.7-1
   - hostapd : 升级至 22 2020-06-08
+  - mwan3 : 升级至 2.10.6
+  - luci-app-netdata : 升级至 1.0-3
+  - luci-app-chinadns-ng : 升级至 1.1-7-xiaoqingfengMod
+  - netdata : 升级至 1.29.1-1
 
 + 软件包
-  - luci-app-jd-dailybonus（京东签到） : 升级至 1.0.0-20210120
   - luci-app-serverchan : 升级至 1.80-8
   - luci-app-uugamebooster ： 新增包 1.0-8
+  - luci-app-aliddns : 升级至 0.4.0-1
+  - nlbwmon : 升级至 3
+
++ 内置主题
+  - luci-theme-argon : 升级至 1.7.0-20200909
+  - luci-theme-edge : 升级至 2.5-20210107
 
 ### v2020.09.05
 
