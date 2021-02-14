@@ -5,7 +5,7 @@
 ## 主版本：适用于x86_64软路由
 
 + 正式发布（Release）：v2020.09.05 （内核v5.4.61）
-+ 开发阶段性版本（Snapshot）：v2021.01.23 （内核v5.4.91）
++ 开发阶段性版本（Snapshot）：v2021.02.14 （内核v5.4.95）
 
 ## 下载位置
 
@@ -15,15 +15,11 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 
 #### 特别版
 
-**HomeLede2021.01.23**(内核：5.4.91)
+**HomeLede2021.02.14**(内核：5.4.95)
 
-百度网盘：https://pan.baidu.com/s/1fFUV7I-8X-4OPowlHqm_dQ 提取码：wgg2
+百度网盘：https://pan.baidu.com/s/1s0neLn02la-Rg0KUkUlQ2w 提取码：syjc 
 
-天翼云盘：https://cloud.189.cn/t/eEBFjiYZRbAz 访问码:4ejr
-
-**HomeLede2020.12.24**(内核：5.4.84)
-
-百度网盘：https://pan.baidu.com/s/1s6La2Rq-WPClhg5hpjoD1Q 提取码：twn8 
+天翼云盘：https://cloud.189.cn/t/NNN7FzieYvEj 访问码:no0q
 
 ### 正式版本
 **HomeLede2020.09.05**（内核：5.4.61）
