@@ -15,7 +15,7 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 
 #### 特别版
 
-**HomeLede2021.02.14**(内核：5.4.95)
+**HomeLede2021.02.14**（内核：5.4.95）
 
 百度网盘：https://pan.baidu.com/s/1s0neLn02la-Rg0KUkUlQ2w 提取码：syjc 
 
