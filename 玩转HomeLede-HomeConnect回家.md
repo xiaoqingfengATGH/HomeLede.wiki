@@ -37,3 +37,4 @@ L2TP over IPSec协议被全部主流操作系统支持，包括PC及手机端。
 
 - Home Connect 的L2TP over IPSec需要500,1701,4500三个端口的UDP协议才可以工作。
 - Home Connect底层基于Softethervpn，高级用户可以使用Softethervpn客户端连接后配置。如修改内置网桥，虚拟Hub设置，可能导致Home Connect管理界面失效。
+- 请不要与固件之前版本自带的IPSec VPN服务器一起使用。（端口冲突）
