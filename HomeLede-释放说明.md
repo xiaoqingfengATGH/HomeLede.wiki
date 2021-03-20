@@ -2,12 +2,13 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
-### v2021.02.14 特别版
+### v2021.03.20
 
-内核升级至v5.4.95，内置分区扩充至2G。
+内核升级至v5.4.105，内置分区扩充至2G。
 
 软路由建议内存容量:2G
 
++ 上线VPN解决方案——HomeConnect 1.2 ，支持PC、手机、平板全终端接入。 [使用说明](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-HomeConnect%E5%9B%9E%E5%AE%B6)
 + Beam默认集成至PSW，PSW默认启动，0配置上网。
 + 为HomeClash内置Beam配置，启用Clash即可使用。**PSW、HomeClash不可以同时开启，如果使用HomeClash，请一定关闭PSW之后再使用**
 + Docker限制每个容器默认日志容量至10M，避免长时间运行容器占满硬盘。[手动清理方法请参考FAQ](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9B%BA%E4%BB%B6%E4%B8%80%E9%87%8D%E5%90%AF%E5%90%84%E7%A7%8D%E9%85%8D%E7%BD%AE%E5%B0%B1%E6%81%A2%E5%A4%8D%E9%85%8D%E7%BD%AE%E9%83%BD%E4%BF%9D%E5%AD%98%E4%B8%8D%E4%B8%8A)
@@ -17,37 +18,37 @@
 + 调整dnscrypt-proxy内置海外组DNS
 + 调整PSW中直连/代理列表内容，海外DNS全部代理
 + dnsmasq-china-list：全部使用smartdns国内组解析
-+ 内置京东签到： luci-app-jd-dailybonus : 1.0.3-20210125
++ 内置京东签到： luci-app-jd-dailybonus
 
 + DNS组件升级
   - AdGuardHome 升级至 v0.105
-  - chinadns-ng : 升级至 1.0-beta.24-1-xiaoqingfengMod
+  - chinadns-ng : 升级至 1.0-beta.24-3-xiaoqingfengMod
+  - smartdns ：升级至 Release33-20210131-xiaoqingfengMod
 
 + 分流软件升级
   - 增加Beam(Docker) 1.0
-  - Passwall 升级至 4-15-20210213-xiaoqingfengMod
-  - HomeClash 升级至 0.41.14-beta-xiaoqingfengMod
-  - SSR Plus 升级至 2021.02.12
+  - Passwall 升级至 4-17-20210314-xiaoqingfengMod
+  - HomeClash 升级至 0.42.03-beta-xiaoqingfengMod
+  - SSR Plus 升级至 183-9
 
 + 分流软件底层组件
-  - Xray： v1.3.0
+  - Xray： v1.4.0
   - v2ray 不再集成
   - kcptun: 20210103-1
   - Trojan-Go:0.8.2
-  - Brook: 20210101
+  - Brook: 20210214
 
 + 内置组件
-  - homeredirect : 升级至 1.2
-  - infinityfreedom主题：升级至1.5
+  - homeredirect : 升级至 1.2 稳定性改进
+  - infinityfreedom主题：升级至1.5，适配多种热门软件
   - luci-lib-docker : 升级至 2020.7.12
   - luci-app-dockerman : 升级至 2020.11.24
   - miniupnpd : 升级至 2.2.1-1
-  - dockerd : 升级至 20.10.2-2
+  - docker : 升级至 20.10.5
   - base-files : 升级至 240
   - UnblockNeteaseMusicGo : 升级至 0.2.5
   - WiredGuard : 升级至 1.0.20200908
   - frp : 升级至 0.34.3
-  - smartdns : 升级至 Release33-20210131-xiaoqingfengMod
   - vmware tools : 升级至 11.2.0 解决内存泄露问题
   - dnsmasq ：升级至 2.82-10
   - dropbear ：升级至 2020.81-2
@@ -56,10 +57,11 @@
   - ppp ： 升级至 6 2020-10-03 支持并发多拨
   - lldpd : 升级至 1.0.7-1
   - hostapd : 升级至 22 2020-06-08
-  - mwan3 : 升级至 2.10.6
+  - mwan3 : 升级至 2.10.8
   - luci-app-netdata : 升级至 1.0-3
   - luci-app-chinadns-ng : 升级至 1.1-7-xiaoqingfengMod
-  - netdata : 升级至 1.29.1-1
+  - netdata : 升级至 1.29.1-1 屏蔽无效监控项
+  - luci-app-jd-dailybound: 1.0.5-20210316
 
 + 软件包
   - luci-app-serverchan : 升级至 1.80-8
@@ -68,8 +70,8 @@
   - nlbwmon : 升级至 3
 
 + 内置主题
-  - luci-theme-argon : 升级至 1.7.0-20200909
-  - luci-theme-edge : 升级至 2.5-20210107
+  - luci-theme-argon : 升级至 1.7.0-20210320
+  - luci-theme-edge : 升级至 2.5-20210320
 
 ### v2020.09.05
 
