@@ -2,6 +2,45 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
+#### v2021.04.05 测试版
+
+内核升级至v5.4.109
+
++ 分流软件升级
+  - Passwall 升级至 4-17-20210314-xiaoqingfengMod 重新调整适配至HomeLede内置DNS解决方案逻辑
+  - HomeClash 升级至 0.42.03-beta-xiaoqingfengMod 2021.04.05
+  - SSR Plus 升级至 2021.04.05
+
++ 分流底层组件
+  - xray-core: 升级至 1.4.2
+  - xray-plugin: 升级至 1.4.2
+  - trojan-go: 升级至 0.8.3
+  - brook: 升级至 20210401
+
++ 内置组件
+  - luci-app-beamInDocker: 调整beam容器内置的dns配置
+  - chinadns-ng : 升级至 1.0-beta.24-4-xiaoqingfengMod
+  - miniupnpd : 升级至 to 2.2.1-2
+  - luci-app-jd-dailybouns : 同步至 2021.03.28
+  - 多线多拨（luci-app-syncdial）：修正在线线路检测错误问题
+  - openssl: 升级至 1.1.1k
+  - v2ray-plugin: 升级至 4.37.0
+  - haproxy: 升级至 2.2.11
+  - netdata : 升级至 1.29.3
+  - golang ：升级至1.16-3
+  - luci-app-mwan3 调整中文翻译
+  - luci-app-uhttpd 调整中文翻译
+
++ 软件包
+  - 网易云音乐：Fix go unblockmusic can't change provider (#6616)
+  - UU加速器（uugamebooster）: 升级至 2.9.0
+  - 迅雷加速器（luci-app-xlnetacc）: 升级至 1.0.5 (#6622)
+  - 百度网盘（baidupcs-web）: 升级至 v3.7.3
+  - Server酱（luci-app-serverchan）: 升级至 1.83-9
+  - rblibtorrent: 升级至 v1.2.13
+  - qBittorrent: 升级至 v4.3.4.1
+  - strongswan :  升级至 5.9.1-8
+
 ### v2021.03.20
 
 内核升级至v5.4.105，内置分区扩充至2G。
