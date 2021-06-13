@@ -4,8 +4,8 @@
 
 ## 主版本：适用于x86_64软路由
 
-+ 正式发布（Release）：v2021.03.20 （内核v5.4.105）
-+ 开发阶段性版本（Snapshot）：v2021.04.18 （内核v5.4.113）
++ 正式发布（Release）：v2021.06.13 （内核v5.4.124）
++ 开发阶段性版本（Snapshot）：N/A
 
 ## 下载位置
 
@@ -14,6 +14,12 @@
 Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscKk
 
 ### 正式版本
+
+**HomeLede2021.06.13**（内核：5.4.124）
+
+百度网盘：https://pan.baidu.com/s/1SOBn96BehOZ8-ZYxODwSzg 提取码：5d2r 
+
+天翼云盘：https://cloud.189.cn/t/vEB3uyvueAva  访问码:sj8u
 
 **HomeLede2021.03.20**（内核：5.4.105）
 
@@ -76,6 +82,10 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 **HomeLede2020.04.04**
 
 百度网盘：https://pan.baidu.com/s/1jNmYKJRym-zsygtY2FlJwA 提取码：glhp
+
+### 群管理员Interesting Gang 维护版本：适用于x86，基于官方版本定制
+
+https://github.com/SakuraFallingMad/OpenWrt_HomeLede_Mod
 
 ### 讨论群网友（Alick Zhou）维护版本：适用于斐讯N1
 
