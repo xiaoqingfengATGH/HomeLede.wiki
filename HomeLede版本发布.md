@@ -4,7 +4,7 @@
 
 ## 主版本：适用于x86_64软路由
 
-+ 正式发布（Release）：v2021.06.13 （内核v5.4.124）
++ 正式发布（Release）：v2021.10.03 （内核v5.4.150）
 + 开发阶段性版本（Snapshot）：N/A
 
 ## 下载位置
@@ -14,6 +14,12 @@
 Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscKk
 
 ### 正式版本
+
+**HomeLede2021.10.03**（内核：5.4.150）
+
+百度网盘：https://pan.baidu.com/s/1wzikleBnGujf-TToL_7kJg  提取码：fsts 
+
+天翼云盘：龟速上传中
 
 **HomeLede2021.06.13**（内核：5.4.124）
 
