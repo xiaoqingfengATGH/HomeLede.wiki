@@ -6,6 +6,8 @@
 
 内核升级至v5.4.150
 
+**提示：如果使用固件内置的DNS方案，请勿开启TurboAcc中的DNS缓存**
+
 + DNS套件
   - smartdns : 升级至Release31.2020.05.11
   - 移除dnsmasq-chinalist
