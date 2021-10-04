@@ -17,7 +17,7 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 
 **HomeLede2021.10.03**（内核：5.4.150）
 
-百度网盘：https://pan.baidu.com/s/1wzikleBnGujf-TToL_7kJg  提取码：fsts 
+百度网盘：https://pan.baidu.com/s/1N8np5ECkqlRUDK4pb4AOKA 提取码：ysja 
 
 天翼云盘：龟速上传中
 
