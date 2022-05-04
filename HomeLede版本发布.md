@@ -15,7 +15,7 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 
 ### 正式版本
 
-**HomeLede2022.05.04**（内核：5.4.158）
+**HomeLede2022.05.04**（内核：5.15.36）
 
 百度网盘：https://pan.baidu.com/s/13TUJJbaLoqrGd1E4UPG0jA 提取码：1044 
 
