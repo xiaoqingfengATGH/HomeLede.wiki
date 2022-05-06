@@ -14,6 +14,7 @@
 * [Esxi安装+HomeLede](https://www.youtube.com/watch?v=fc_mi1RLchs)
 * [PVE+LXC](https://www.right.com.cn/forum/thread-4053183-1-1.html)
 * [硬路由主+HomeLede旁方案](https://blog.csdn.net/u012861744/article/details/112463657)
+* [物理机部署](https://openwrt.jackeroo.org/#/%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/OpenWrt%E7%B3%BB%E7%BB%9F%E5%AE%89%E8%A3%85)
 
 ## 版本一览
 
