@@ -4,7 +4,7 @@
 
 ## 主版本：适用于x86_64软路由
 
-+ 正式发布（Release）：v2022.05.05 （内核v5.15.37）
++ 正式发布（Release）：v2022.05.09 （内核v5.15.37）
 + 开发阶段性版本（Snapshot）：N/A
 
 ## 下载位置
@@ -15,9 +15,9 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 
 ### 正式版本
 
-**HomeLede2022.05.05**（内核：5.15.37）
+**HomeLede2022.05.09**（内核：5.15.37）
 
-百度网盘：https://pan.baidu.com/s/1w7wV34t_AevBFdqn64X6CA?pwd=klss 提取码：klss 
+百度网盘：https://pan.baidu.com/s/1jWQKhgYrvN606KpBAxlTwg?pwd=cx7d 提取码：cx7d 
 
 天翼云盘：https://cloud.189.cn/t/yEZvu2qIJjUj 访问码:pib0
 
