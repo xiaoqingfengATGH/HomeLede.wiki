@@ -2,6 +2,16 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
+### v2022.05.09
+
+内核升级至v5.15.37
+
++ DNS套件
+  - smartdns : 小幅更新。鉴于国内ISP DNS劫持行为愈发严重，默认内置DNS全部采用DOH协议。
+  - dnscrypt-proxy2: 升级至 2.1.1 调整内置DNS，全部采用DOH协议。地点分布在台湾省，新加坡，日本等地区。
+  - chinadns-ng ： 小幅更新。改进稳定性。
+  - AdGuardHome ： 升级至 v0.107.6，默认不启用广告过滤。如需要请登录后打开。
+
 ### v2021.10.03
 
 内核升级至v5.4.150
@@ -13,33 +23,24 @@
   - 移除dnsmasq-chinalist
   - dnscrypt-proxy2: 升级至 2.1.0-2 调整内置DNS，新增4个DNSCrypt协议服务器
 
-+ 分流软件升级
-  - Passwall 升级至 4.36-1-xiaoqingfengMod 适配HomeLede内置DNS方案，关闭内置方案后，可以使用100% PSW DNS方案
-  - HomeClash 升级至 0.43.06-beta-xiaoqingfengMod
-  - SSR Plus 升级至 184-9 2021.10.02
++ 分流软件
+  - Passwall 升级至 4.5.4-2 xiaoqingfengMod 适配HomeLede内置DNS方案，支持PSW全部模式（中国列表以外，中国列表，防火墙表，全局）
+  - HomeClash 升级至 v0.45.06-beta-xiaoqingfengMod
+  - SSR Plus 升级至 184-9 2022.05最近版本
 
 + 分流底层组件
-  - xray-core: 升级至 1.4.5-2
-  - v2ray-core: 升级至 4.42.2-13
-  - trojan-go: 升级至 0.10.6
-  - kcptun： 升级至20210624-1
-  - brook: 升级至 20210701
+  - V2ray 版本【 5.0.5 】  
+  - Xray 版本【 1.5.5 】
+  - Trojan-Go 版本【 0.10.6 】
+  - Brook 版本【 20220406 】
+  - Hysteria 版本【 1.0.3 】
 
 + 内置组件
-  - docker : 升级至20.10.8-2
+  - docker : 升级至20.10.14
   - luci-app-dockerman : 升级至 v0.5.25-1
-  - 京东签到：升级至09.19
-  - 主题luci-theme-edge：升级至09.19
-  - mwan3 : 升级至 2.10.12
-  - watchcat ： 修正luci配置写入位置错误的问题
-  - nlbwmon : 升级至 2021-09-01-1
+  - 京东签到：21.09最新
+  - watchcat ： 修正luci配置写入位置错误的问题，清除默认配置。
   - 另有几十项升级略...
-
-+ 软件包
-  - 网易云音乐：更新至10.01
-  - Server酱（luci-app-serverchan）: 升级至2.01.4-9
-  - 阿里云网盘WebDav：luci-app-aliyundrive-webdav
-  - qbittorrent: 升级至 v4.3.8
 
 ### v2021.06.13
 
