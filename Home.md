@@ -33,7 +33,7 @@ HomeLede是一款面向家庭使用场景设计，稳定，可靠，简单易用
 + 提供暗黑风格的原创主题infinityfreedom
 
 ## 固件最新版本 
-v2022.05.05
+v2022.05.10
 
 ## 获取版本
 [版本发布地址合集](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83)
