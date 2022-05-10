@@ -2,14 +2,14 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
-### v2022.05.09
+### v2022.05.10
 
-内核升级至v5.15.37
+内核升级至v5.15.38
 
 + DNS套件
-  - smartdns : 小幅更新。鉴于国内ISP DNS劫持行为愈发严重，默认内置DNS全部采用DOH协议。
-  - dnscrypt-proxy2: 升级至 2.1.1 调整内置DNS，全部采用DOH协议。地点分布在台湾省，新加坡，日本等地区。
-  - chinadns-ng ： 小幅更新。改进稳定性。
+  - smartdns : 国内DNS组，小幅更新，使用TCP443及PING测速。鉴于国内ISP DNS劫持行为愈发严重，默认内置DNS全部采用DOH协议。
+  - dnscrypt-proxy2: 升级至 2.1.1 调整内置DNS，全部采用DOH协议，无过滤，无logging，来自全球著名服务商，以及地点分布在台湾省，新加坡，日本等地区的服务商。
+  - chinadns-ng ： 小幅更新。修改无法更新内置网址脚本缺陷（[来自 SakuraFallingMad](https://github.com/SakuraFallingMad)）。
   - AdGuardHome ： 升级至 v0.107.6，默认不启用广告过滤。如需要请登录后打开。
 
 + 分流软件
@@ -25,7 +25,10 @@
   - Hysteria 版本【 1.0.3 】
 
 + 内置组件
-  - docker : 升级至20.10.14
+  - Upnp ： 完美兼容BitComet、Emule、360摄像头等设备，新型设备（如游戏设备）请考虑启用TurboAcc中的锥形NAT。
+  - Qos Nftables： 内置常见小包协议流量优先 策略，开启后可明显改善较重网络负载下（如开启大量链接的P2P软件，BT，PT），其他设备上网体验。
+  - 内置infinityfreedom主题：适配固件内插件，调整配色及提示文字，保证暗黑风格条件下显示舒适。
+  - docker : 升级至20.10.12
   - luci-app-dockerman : 升级至 v0.5.25-1
   - 京东签到：21.09最新
   - watchcat ： 修正luci配置写入位置错误的问题，清除默认配置。
