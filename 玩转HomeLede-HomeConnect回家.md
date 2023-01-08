@@ -32,6 +32,7 @@ L2TP over IPSec协议被全部主流操作系统支持，包括PC及手机端。
 - 苹果手机，添加VPN配置，类型选择L2TP，秘钥处填写HomeConnect的预共享秘钥。
 - 安卓手机，添加VPN，类型选择“L2TP/IPSec PSK”。
 - Mac可参考上述配置。
+- Windows11 配置同Windows10，如果无法连接，请参考[解决方案](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E5%85%B3%E4%BA%8EWindows11-%E6%97%A0%E6%B3%95%E4%BD%BF%E7%94%A8HomeConnect%E8%BF%9E%E6%8E%A5%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 
 ##### 其他提示:
 
