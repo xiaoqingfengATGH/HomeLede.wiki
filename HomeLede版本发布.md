@@ -4,7 +4,7 @@
 
 ## 主版本：适用于x86_64软路由
 
-+ 正式发布（Release）：v2022.05.10 （内核v5.15.38）
++ 正式发布（Release）：v2023.01.30 （内核v6.1.8）
 + 开发阶段性版本（Snapshot）：N/A
 
 ## 下载位置
@@ -14,6 +14,9 @@
 Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscKk
 
 ### 正式版本
+
+**HomeLede2023.01.30**（内核：6.1.8）
+百度网盘：https://pan.baidu.com/s/1LqcKA8WSksBUgJOGDbX54g?pwd=z91s 提取码：z91s 
 
 **HomeLede2022.05.10**（内核：5.15.38）
 
