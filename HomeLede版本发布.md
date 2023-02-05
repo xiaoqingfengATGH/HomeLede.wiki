@@ -5,13 +5,23 @@
 ## 主版本：适用于x86_64软路由
 
 + 正式发布（Release）：v2023.01.30 （内核v6.1.8）
-+ 开发阶段性版本（Snapshot）：N/A
++ 开发阶段性版本（Snapshot）：v2023.02.05 （内核v6.1.9）
 
 ## 下载位置
 
 ### 正式版及开发阶段性版本
 
 Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscKk
+
+### 测试版本
+
+**HomeLede2023.01.30**（内核：6.1.9）
+
+百度网盘：https://pan.baidu.com/s/1dOH26Q92mCnOkIneAAXB_g?pwd=g73p 提取码：g73p 
+
+- mini-snmpd
+- cloudflare ddns
+- mini-upnpd
 
 ### 正式版本
 
