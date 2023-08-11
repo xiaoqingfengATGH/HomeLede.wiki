@@ -17,7 +17,7 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 
 **HomeLede2023.01.30**（内核：6.1.9）
 
-百度网盘：https://pan.baidu.com/s/1dOH26Q92mCnOkIneAAXB_g?pwd=g73p 提取码：g73p 
+百度网盘：https://pan.baidu.com/s/18w1Bx51bpkDmyrcNjq4LTg 提取码：l32l 
 
 - mini-snmpd
 - cloudflare ddns
