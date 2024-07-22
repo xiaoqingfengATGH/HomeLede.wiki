@@ -30,10 +30,10 @@ HomeLede是一款面向家庭使用场景设计，稳定，可靠，简单易用
 + 预置OpenVMTools（优化在虚拟化环境中运行速度）
 + 支持网络访问管控（基于MAC黑白名单，按访问网站地址，按时间段控制）
 + 提供Aria2下载工具（远程或者本地下载普通链接，磁力链，BT等全部主流格式，挂载NAS后可直接下载到NAS）
-+ 提供暗黑风格的原创主题infinityfreedom
++ 提供暗黑风格的原创主题infinityfreedom及infinityfreedom-ng
 
 ## 固件最新版本 
-[v2023.01.30](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83)
+[v2024.07.22](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83)
 
 ## 获取版本
 [版本发布地址合集](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83)
