@@ -15,6 +15,10 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 
 ### 测试版本
 
+**HomeLede2024.07.22**（内核：6.1.89）
+
+百度网盘：https://pan.baidu.com/s/1qnbJX6BQOhDE5eao3r8mXw?pwd=b4iw 提取码: b4iw 
+
 **HomeLede2023.01.30**（内核：6.1.9）
 
 百度网盘：https://pan.baidu.com/s/18w1Bx51bpkDmyrcNjq4LTg 提取码：l32l 
