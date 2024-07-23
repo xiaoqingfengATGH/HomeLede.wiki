@@ -13,7 +13,7 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 
 ### 测试版本
 
-**HomeLede2024.07.22**（内核：6.1.98）
+**HomeLede2024.07.23**（内核：6.1.98）
 
 百度网盘：https://pan.baidu.com/s/1IcOW9hEaqM6oJ-afzZsHtg?pwd=hr4u 提取码: hr4u 
 
