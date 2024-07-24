@@ -2,8 +2,8 @@
 
 ## 主版本：适用于x86_64软路由
 
-+ 正式发布（Release）：v2023.01.30 （内核v6.1.8）
-+ 开发阶段性版本（Snapshot）：v2024.07.23 （内核v6.1.98）
++ 正式发布（Release）：v2024.07.24 （内核v6.1.100）
++ 开发阶段性版本（Snapshot）：N/A
 
 ## 下载位置
 
@@ -13,23 +13,13 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 
 ### 测试版本
 
-**HomeLede2024.07.23**（内核：6.1.98）
-
-百度网盘：https://pan.baidu.com/s/1IcOW9hEaqM6oJ-afzZsHtg?pwd=hr4u 提取码: hr4u 
-
-**HomeLede2024.07.22**（内核：6.1.98）
-
-百度网盘：https://pan.baidu.com/s/1qnbJX6BQOhDE5eao3r8mXw?pwd=b4iw 提取码: b4iw 
-
-**HomeLede2023.01.30**（内核：6.1.9）
-
-百度网盘：https://pan.baidu.com/s/18w1Bx51bpkDmyrcNjq4LTg 提取码：l32l 
-
-- mini-snmpd
-- cloudflare ddns
-- mini-upnpd
+N/A
 
 ### 正式版本
+
+**HomeLede2024.07.24**（内核：6.1.100）
+
+百度网盘：https://pan.baidu.com/s/1yWG9ihDR74-lgKJLKlKIew?pwd=9vuu 提取码: 9vuu 
 
 **HomeLede2023.01.30**（内核：6.1.8）
 
