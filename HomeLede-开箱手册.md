@@ -28,7 +28,24 @@
 
 通常到了这步，即可正常上网了。固件自带的多级DNS方案（去广告、国内域名加速、国内外分流解析、缓存等等）已经预先配置完毕，并不需要额外操作。
 
+###  HomeLede 2024
 
+此版本中 DNS 方案已经由原来的简化到 adGuard + Mosdns 组合，且依然实现了之前版本所有功能。如果您使用Passwall2，固件还与Passwall2做了深度集成，Mosdns将根据passwall2的分流规则生成dns配置。MosDns已经无需额外配置。
+
+此版本中Passwall2 以XRay为核心进行分流，分流依据是geosite和geoip，保持这两个文件常新非常重要，建议设置好固件后更新一次。具体位置如下：
+<img width="932" alt="image" src="https://github.com/user-attachments/assets/1337d667-2b88-4549-8efe-e4a83a6471b2">
+
+#### 如果您不使用Passwall2，只想在国内环境下获得无污染的DNS解析
+（1）按照上面步骤，更新分流依据是geosite和geoip。
+
+（2）在固件命令行执行如下命令
+```
+/usr/bin/homeledeCore mosdnsDefaultConfGenerate -g /usr/share/v2ray -o /var/mosdns
+/etc/init.d/mosdns restart
+```
+此命令将根据您的网络环境生成推荐配置，之后每次更新规则文件后，再次执行生成优化配置。
+
+###  以下适用于HomeLede2023及之前版本
 
 如果你想对DNS再多做一些优化，则可以参考如下步骤，再次强调，以下步骤非必须，请在您了解相关知识的前提下操作。
 
