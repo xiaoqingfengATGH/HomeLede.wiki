@@ -21,6 +21,8 @@ N/A
 
 百度网盘：https://pan.baidu.com/s/1HzHTkuRZKsRXylP2WNColw?pwd=wcg6 提取码: wcg6 
 
+123网盘：https://www.123pan.com/s/uw3GTd-NCCEd.html  提取码:PcEW
+
 **HomeLede2024.07.24**（内核：6.1.100）
 
 百度网盘：https://pan.baidu.com/s/1yWG9ihDR74-lgKJLKlKIew?pwd=9vuu 提取码: 9vuu 
