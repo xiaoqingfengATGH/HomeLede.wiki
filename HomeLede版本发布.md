@@ -2,7 +2,7 @@
 
 ## 主版本：适用于x86_64软路由
 
-+ 正式发布（Release）：v2024.07.24 （内核v6.1.100）
++ 正式发布（Release）：v2024.08.03 （内核v6.6.40）
 + 开发阶段性版本（Snapshot）：N/A
 
 ## 下载位置
@@ -16,6 +16,10 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 N/A
 
 ### 正式版本
+
+**HomeLede2024.08.03** (内核：6.6.40)
+
+百度网盘：https://pan.baidu.com/s/1HzHTkuRZKsRXylP2WNColw?pwd=wcg6 提取码: wcg6 
 
 **HomeLede2024.07.24**（内核：6.1.100）
 
