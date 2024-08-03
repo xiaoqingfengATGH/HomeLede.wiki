@@ -2,6 +2,20 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
+### v2024.08.03
+
+内核升级至6.6.40
+
++ DNS套件
+  - mosdns： 会自动根据/usr/share/v2ray目录中geosite.dat及geoip.dat生成分流解析配置。可以在Passwall2的规则管理中更新这两个文件。
+  - AdGuardHome: 控制台入口 会自动出现在DNS菜单下 默认路径是 路由IP:3000 用户名root，密码password
+
++ 分流软件
+  - Passwall2 以XRay为分流入口，默认的XRay分流DNS没有做到目标域名由指定的远程服务器解析，本次更新重构了DNS解析规则。使得mosdns会按照passwall2配置的分流规则进行分流解析，且需要代理的域名由指定远程节点解析，而不是默认由passwall2默认远程节点解析，实现了最优远程访问。
+  - 软件包提供 Passwall 1代，SSR Plus, OpenClash，如需要可以自行安装，也可以使用固件私有软件源实现全自动安装。
+    需要注意，本固件开箱即用仅适配了mosdns及passwall2，安装其他分流软件可能需要额外设置，熟悉此方面知识的用户可以尝试。
+  - 所有底层传输协议软件包已经拉到最新。
+
 ### v2024.07.24
 
 内核升级至v6.1.100
