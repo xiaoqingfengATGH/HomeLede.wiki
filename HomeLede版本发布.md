@@ -1,4 +1,5 @@
 # HomeLede 版本发布地址集合
+![visits since 2024.07.23](https://views.whatilearened.today/views/github/xiaoqingfengATGH/deplives.svg)
 
 ## 主版本：适用于x86_64软路由
 
