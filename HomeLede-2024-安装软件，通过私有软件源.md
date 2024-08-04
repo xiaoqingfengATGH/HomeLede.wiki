@@ -14,7 +14,7 @@
 
 注意：不要解压成双层的，比如 软件包/软件包/， “软件包”目录有两层将无法运行。
 
-
+安装软件技巧，请参考： [安装软件示例](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1-%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C-%E5%AE%89%E8%A3%85%E8%BD%AF%E4%BB%B6-%E9%80%9A%E8%BF%87%E7%A7%81%E6%9C%89%E8%BD%AF%E4%BB%B6%E6%BA%90%E6%9C%8D%E5%8A%A1%E5%99%A8#%E5%AE%9E%E6%93%8D%E4%BB%8E%E7%A7%81%E6%9C%89%E8%BD%AF%E4%BB%B6%E6%BA%90%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%AE%89%E8%A3%85%E8%BD%AF%E4%BB%B6)
 
 
 #### 以下为临时公网软件源，不保证长期可用。
