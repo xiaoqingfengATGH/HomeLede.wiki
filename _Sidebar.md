@@ -43,6 +43,7 @@
 
 ## 沟通联络
 
+* [鼓励下作者](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E8%AF%B7%E4%BD%9C%E8%80%85%E5%96%9D%E6%9D%AF%E5%92%96%E5%95%A1%EF%BC%8C%E6%94%AF%E6%8C%81%E5%9B%BA%E4%BB%B6%E7%A0%94%E5%8F%91)
 * [电报群](https://t.me/t_homelede)
 * [QQ群1：1030484865](https://jq.qq.com/?_wv=1027&k=PtlQp9Z9)
 * [QQ群2：807741215](https://jq.qq.com/?_wv=1027&k=z9phzgtx)
