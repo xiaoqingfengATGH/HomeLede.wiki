@@ -1,6 +1,6 @@
 ![](https://github.com/xiaoqingfengATGH/HomeLede/wiki/Wiki_Logo.png)
 
-> #### 一款适合家庭使用，稳定，可靠，简单易用的软路由固件。
+> #### 一款适合家庭使用，稳定，可靠，简单易用的软路由固件。![visits since 2024.07.23](https://views.whatilearened.today/views/github/xiaoqingfengATGH/deplives.svg)
 
 HomeLede是一款面向家庭使用场景设计，稳定，可靠，简单易用的软路由固件。HomeLede基于Openwrt构建，吸收社区中众多开源作者的作品，同时自行维护一系列应用以及解决方案，并将它们整合后一同应用于固件中。欢迎认同固件理念，并且喜欢软路由的发烧友，爱好者加入，一同打造最好的家用路由固件。
 
