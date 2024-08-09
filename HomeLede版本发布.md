@@ -10,6 +10,9 @@
 
 ### 正式版及开发阶段性版本
 
+补丁：针对使用ss协议节点的用户，如果发现使用passwall2无法上网，请下载https://share.weiyun.com/SzUOLKBf
+随后将文件上传到固件 /usr/bin 覆盖原文件。随后重启passwall2。
+
 Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscKk
 
 ### 测试版本
