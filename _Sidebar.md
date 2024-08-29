@@ -13,6 +13,7 @@
 ## 安装部署
 * [Esxi虚拟化+硬盘扩容](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1-%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C-%E4%BD%BF%E7%94%A8Esxi%E8%99%9A%E6%8B%9F%E5%8C%96%E9%83%A8%E7%BD%B2)
 * [Esxi安装+HomeLede](https://www.youtube.com/watch?v=fc_mi1RLchs)
+* [HomeLede旁路由配置方法](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E6%97%81%E8%B7%AF%E7%94%B1%E9%85%8D%E7%BD%AE)
 * [PVE+LXC](https://www.right.com.cn/forum/thread-4053183-1-1.html)
 * [硬路由主+HomeLede旁方案](https://blog.csdn.net/u012861744/article/details/112463657)
 * [物理机部署](https://openwrt.jackeroo.org/#/%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/OpenWrt%E7%B3%BB%E7%BB%9F%E5%AE%89%E8%A3%85)
