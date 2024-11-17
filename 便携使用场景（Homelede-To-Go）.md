@@ -12,6 +12,10 @@
 
 * 体验与家庭透明环境一致
 
+# 方案全览
+
+![image](https://github.com/user-attachments/assets/539d7b08-a627-4a7b-b69f-01e89a3140a8)
+
 # 配置方式
 
 接下来以Windows11环境，使用VMWare WorkStation虚拟化环境为例介绍。
