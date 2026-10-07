@@ -3,15 +3,12 @@
 
 ## 主版本：适用于x86_64软路由
 
-+ 正式发布（Release）：v2024.08.03 （内核v6.6.40）
++ 正式发布（Release）：v2026.10.01 （内核v6.18.55）
 + 开发阶段性版本（Snapshot）：N/A
 
 ## 下载位置
 
-### 针对2024版本的补丁
 
-针对使用ss协议节点的用户，如果发现使用passwall2无法上网，请下载https://share.weiyun.com/SzUOLKBf
-随后将文件上传到固件 /usr/bin 覆盖原文件。随后重启passwall2以及固件。
 
 ### 正式版及开发阶段性版本
 
@@ -23,11 +20,23 @@ N/A
 
 ### 正式版本
 
+
+**HomeLede2026.10.01** (内核：6.18.55)
+
+
+百度网盘：https://pan.baidu.com/s/1otQBQ1-CzRZxUVuo_cKAYg?pwd=pcej 提取码:pcej
+
+
 **HomeLede2024.08.03** (内核：6.6.40)
 
 百度网盘：https://pan.baidu.com/s/1HzHTkuRZKsRXylP2WNColw?pwd=wcg6 提取码: wcg6 
 
 123网盘：https://www.123pan.com/s/uw3GTd-NCCEd.html  提取码:PcEW
+
+### 针对2024版本的补丁
+
+针对使用ss协议节点的用户，如果发现使用passwall2无法上网，请下载https://share.weiyun.com/SzUOLKBf
+随后将文件上传到固件 /usr/bin 覆盖原文件。随后重启passwall2以及固件。
 
 **HomeLede2024.07.24**（内核：6.1.100）
 
