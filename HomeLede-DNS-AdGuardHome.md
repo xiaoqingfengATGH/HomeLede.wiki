@@ -1,5 +1,7 @@
 
 
+> **版本适用说明（历史文档）**：本页关于 HomeLede 内置复合 DNS、AdGuardHome 去广告及其配置操作的内容，仅适用于 **HomeLede 2024 及之前版本**。当前版本已不再采用旧版复合 DNS 方案，也不再预置去广告服务。以下正文、截图、端口和 AdGuardHome 账号信息保留供旧版用户参考，不代表当前版本的默认配置；新版用户请勿直接照搬。
+
 固件内置AdGuardHome作为去广告方案。AdGuardHome基于DNS过滤方式，一次部署，全家庭内网生效。
 
 去广告原理及常见技术对比，[请见这里](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E6%BC%AB%E8%B0%88%E5%8E%BB%E5%B9%BF%E5%91%8A%EF%BC%8C%E5%8E%9F%E7%90%86%E5%8F%8A%E9%81%BF%E5%9D%91%E6%8C%87%E5%8D%97)

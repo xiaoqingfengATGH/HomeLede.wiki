@@ -2,6 +2,8 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
+> **历史版本说明**：以下为 HomeLede 2024 及之前版本的发布记录。其中的复合 DNS、AdGuardHome 去广告及账号配置描述仅适用于对应旧版；当前版本不再采用旧版复合 DNS 方案，也不再预置去广告服务。历史记录保留原样，不代表当前版本的内置功能或默认配置。
+
 ### v2024.08.03
 
 内核升级至6.6.40
