@@ -1,5 +1,7 @@
 通过互联网快速接入家庭网络，实现文件存取，远程控制，是家庭网络日常使用中的典型场景。HomeLede推荐使用IPSec VPN来实现远程接入。不同于OpenVPN、PPTP，softethervpn、ZeroTier等方案，IPSec VPN 被目前主流操作系统原生支持，也就是说在IOS、Android、Windows、Mac OS上，均可以直接接入，而不需要额外安装软件，极大地简化了接入家庭网络的过程。
 
+> **版本声明**：本文适用于 **HomeLede 2024 版及更早版本**。HomeLede 2026 版本起使用新的 HomeVPN 方案（基于 strongSwan IKEv2 + EAP-MSCHAPv2），请参阅《[HomeVPN IKEv2 回家](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-HomeVPN%E5%9B%9E%E5%AE%B6)》。
+
 本方案实施前提：
 
 - 具有公网IP地址（支持IOS、Android、MacOS接入）
