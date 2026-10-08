@@ -1,3 +1,5 @@
+> **版本声明**：本文适用于 **HomeLede 2024 版及更早版本**。HomeLede 2026 版本起使用新的 HomeVPN 方案（基于 strongSwan IKEv2 + EAP-MSCHAPv2），请参阅《[HomeVPN IKEv2 回家](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-HomeVPN%E5%9B%9E%E5%AE%B6)》。
+
 HomeConnect 是为HomeLede固件定制的、简单易用的VPN Server（基于softethervpn5）。HomeConnect提供L2TP over IPSec服务，0配置，开箱即用。可使用ios、android、mac、windows内置VPN客户端直接连接。
 
 
