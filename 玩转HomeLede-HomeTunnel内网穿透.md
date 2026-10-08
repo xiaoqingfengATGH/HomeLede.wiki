@@ -28,49 +28,104 @@ HomeTunnel 是 HomeLede 基于 Cloudflare Tunnel 提供的内网穿透方案，�
 
 登录 LuCI → 顶部菜单“服务” → “HomeTunnel”。
 
-页面共五个标签：
+页面共六个标签：
 
 - **状态**：查看隧道运行状态、保存 ON/OFF 开关书签。
 - **拓扑**：图形化展示当前配置的数据流。
 - **接入**：首次配置向导，完成 Cloudflare 授权、隧道创建、开关服务部署。
 - **接入规则**：添加要开放到公网的内网服务。
 - **设置**：修改隧道名称、域名、运行模式、TTL、自动续期等参数。
+- **使用说明**：在固件内查看使用方法与安全提示。
 
 ### 第一步：完成接入向导
 
-打开“服务 → HomeTunnel → 接入”，按向导完成六步。
+打开“服务 → HomeTunnel → 接入”，按向导完成六步。下面按一次完整绑定的顺序，将 **HomeTunnel 固件端** 与 **Cloudflare 网页端** 的操作对应起来。
 
-#### ① Cloudflare 授权
+> **截图阅读说明**：截图中的域名、子域名和内网地址仅为演示，请替换成你自己的配置。授权链接中的临时参数、设备授权码、账户邮箱以及开关链接中的密钥已在文档图片中遮盖；操作时请使用你当前页面生成的信息，不要照抄截图。两次 Cloudflare 授权用途不同：第①步用于创建 Tunnel，第④步用于部署控制隧道启停的 Worker。
 
-点击“开始授权”，页面会给出一个以 `https://dash.cloudflare.com/argotunnel` 开头的链接。点击链接，在 Cloudflare 页面登录并选择一个域名（不必是最终要使用的域名），然后点击“授权”。完成后回到 HomeTunnel 向导页面，它会自动进入下一步。
+#### ① Cloudflare 授权：允许创建 Tunnel
+
+**HomeTunnel 固件端**：点击“开始授权”，页面会给出一个以 `https://dash.cloudflare.com/argotunnel` 开头的链接。打开这个链接，进入 Cloudflare 授权页面。
+
+![HomeTunnel：开始 Cloudflare 授权并生成授权链接](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step01.png)
+
+**Cloudflare 网页端**：登录自己的账号，在列表中选择一个域名（不必是最终要使用的域名）。
+
+![Cloudflare：选择用于 Tunnel 授权的域名](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step01-Sub1.png)
+
+核对授权对象，点击“授权”。
+
+![Cloudflare：确认并授权 Tunnel](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step01-Sub2.png)
+
+看到成功提示后，关闭该窗口，返回 HomeTunnel 向导。向导会自动继续到下一步。
+
+![Cloudflare：Tunnel 授权成功](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step01-Sub3.png)
 
 > 如果授权链接长时间未出现，检查路由器 DNS 解析是否正常，刷新页面重试。
 
-#### ② 创建隧道
+#### ② 创建隧道：命名并保存凭据
 
-给隧道起一个名字（默认 `hometunnel`），点击“创建隧道”。系统会在 Cloudflare 侧创建一条 tunnel，并把凭据保存在路由器本地。
+**HomeTunnel 固件端**：给隧道起一个名字（默认 `hometunnel`），点击“创建隧道”。系统会在 Cloudflare 侧创建一条 Tunnel，并把凭据保存在路由器本地。
 
-#### ③ 选择域名
+![HomeTunnel：填写隧道名称并创建隧道](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step02.png)
 
-点击“获取域名列表”，下拉框会列出你 Cloudflare 账号下所有可用域名。选择最终要用来开放服务的域名，点击“使用域名”。
+#### ③ 选择域名：确定公网服务使用的域名
+
+**HomeTunnel 固件端**：点击“获取域名列表”，获取 Cloudflare 账号下的域名。
+
+![HomeTunnel：获取 Cloudflare 域名列表](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step03.png)
+
+从下拉框选择最终用于开放服务的域名，确认其状态为“可用”，点击“使用域名”。需要重新查询时，可点击“刷新列表”。
+
+![HomeTunnel：选择可用域名并确认使用](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step03-Sub2.png)
 
 > 只有状态为“可用”的域名才能被选择。如果域名刚添加到 Cloudflare 但 NS 还没切换，会显示“未完全生效”。
 
-#### ④ 授权开关服务
+#### ④ 授权开关服务：完成 Cloudflare 设备授权
 
-开关服务是一个部署在你自己 Cloudflare 账号下的 Worker，用于从外网控制隧道启停。点击“开始授权”，按页面提示打开链接、登录 Cloudflare、核对授权码、点击“Authorize”。授权完成后回到本页。
+开关服务是一个部署在你自己 Cloudflare 账号下的 Worker，用于从外网控制隧道启停。这一步的授权与第①步的 Tunnel 授权不同，需要单独完成。
 
-> 该页面可能显示 “Wrangler”，这是 Cloudflare 官方 CLI 的标识，属正常现象。
+**HomeTunnel 固件端**：点击“开始授权”。
 
-#### ⑤ 部署开关服务
+![HomeTunnel：开始授权开关服务](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step04.png)
 
-输入开关服务要使用的子域名（默认 `ctl`），完整域名会实时显示为 `ctl.<你的域名>`。点击“立即部署”。
+页面生成授权链接和授权码后，打开链接。保持向导页面打开，稍后还要返回这里。
 
-如果该子域名已被其他 Worker 或 DNS 记录占用，向导会提示你换一个子域名，或确认接管。
+![HomeTunnel：生成设备授权链接与授权码](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step04-sub1.png)
 
-#### ⑥ 验证完成
+**Cloudflare 网页端**：在“Authorize your device”页面，确认显示的代码与你当前 HomeTunnel 页面中的授权码一致，再点击 **Continue**。仅在你本人发起这次授权时继续；如果代码过期，请回到向导重新发起授权。
 
-点击“验证”，系统会检查 Cloudflare 授权、隧道、Worker、DNS 记录是否全部就位。通过后隧道开关控制进程启动，并自动跳转到状态页。
+![Cloudflare：核对设备授权码并点击 Continue](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step04-sub2.png)
+
+在“Wrangler wants to access your account”页面核对账号与权限，点击 **Authorize**。
+
+![Cloudflare：检查账号与权限并点击 Authorize](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step04-sub3.png)
+
+看到“Authorization granted to Wrangler”后，即已完成这次授权。关闭窗口并返回 HomeTunnel，页面会自动继续。
+
+![Cloudflare：Wrangler 授权成功并返回向导](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step04-sub4.png)
+
+> 该页面显示的“Wrangler”是 Cloudflare 官方 CLI 的标识，属正常现象。无需为了完成此向导在电脑上另外安装 Wrangler，也无需操作成功页中的 AI 工具推荐。
+
+#### ⑤ 部署开关服务：设置控制子域名
+
+**HomeTunnel 固件端**：输入开关服务使用的子域名，完整域名会实时显示。默认前缀为 `ctl`，即 `ctl.<你的域名>`；你也可以换成自己的前缀。
+
+![HomeTunnel：设置开关服务子域名](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step05.png)
+
+点击“立即部署”，等待日志显示 Worker 上传成功、自定义域名绑定成功。截图中的示例将前缀改成了 `homectl`，后面的开关访问也使用这个前缀。
+
+![HomeTunnel：Worker 上传与自定义域名绑定成功](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step05-sub01.png)
+
+如果该子域名已被其他 Worker 或 DNS 记录占用，向导会提示你换一个子域名，或确认接管。不要接管仍在使用的其他服务。
+
+#### ⑥ 验证完成：结束绑定向导
+
+**HomeTunnel 固件端**：点击“验证”，系统会检查 Cloudflare 授权、隧道、Worker、DNS 记录是否全部就位。通过后隧道开关控制进程启动，并自动跳转到状态页。
+
+![HomeTunnel：验证配置并完成接入向导](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step06.png)
+
+> 默认运行模式为“按需启停”。完成绑定并不意味着内网服务已经持续对外开放；还要配置接入规则，并在需要访问时开启隧道。
 
 > 向导完成后，“接入”页会进入锁定状态。若要更换域名，需要先点击“取消授权”，这会删除 Cloudflare 侧的隧道、DNS 记录和 Worker，但保留本地接入规则。
 
@@ -90,6 +145,22 @@ HomeTunnel 是 HomeLede 基于 Cloudflare Tunnel 提供的内网穿透方案，�
 
 填写后保存并应用，DNS 记录会自动发布到 Cloudflare。
 
+#### 规则示例：将一个内网 HTTPS 服务映射到子域名
+
+截图中添加了一条名为 `VMHost` 的规则：子域名为 `vmhost`，服务地址为 `https://192.168.1.254`。由于示例源站使用自签名证书，勾选了“跳过 TLS 校验”。如果你的源站证书可以正常校验，则无需勾选。
+
+![HomeTunnel：填写接入规则并保存应用](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step07.png)
+
+> 图中使用管理服务演示字段对应关系，不代表建议将 ESXi 等管理入口直接开放到公网。实际使用应优先选择有完善身份认证的业务服务；确需开放管理入口时，应增加访问控制。
+
+#### 拓扑核对：区分控制链路与访问链路
+
+进入“拓扑”，可以核对两条链路：上半部分是“开关书签 → Cloudflare Worker → 路由器开关控制进程”；下半部分是“外网浏览器 → Cloudflare 边缘 → 隧道 → 内网服务”。
+
+![HomeTunnel：核对开关控制链路与内网服务访问链路](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step07-sub01.png)
+
+截图此时显示 **OFF / 隧道未开启**，这是按需模式下尚未打开隧道的状态，并不表示接入规则配置失败。拓扑页下方也可以复制“开”和“关”的书签链接。
+
 > **安全提示**：不建议把路由器管理界面、打印机维护页面等安全防护薄弱的服务开放到公网。NAS、下载机等服务也应设置强密码、开启密码穷举阻断、及时查看日志。
 
 ### 第三步：远程开启与关闭隧道
@@ -103,7 +174,31 @@ HomeTunnel 是 HomeLede 基于 Cloudflare Tunnel 提供的内网穿透方案，�
 - Cloudflare 侧开关服务状态
 - ON / OFF 两个书签链接及二维码
 
-把 ON / OFF 链接保存为浏览器书签，或发到手机。需要访问家中服务时，在外网任意设备打开 ON 链接，隧道即开启（默认 45 分钟，有流量时自动续期）；用完打开 OFF 链接立即关闭。
+把 ON / OFF 链接保存为浏览器书签，或发到自己的手机。需要访问家中服务时，在外网设备打开 ON 链接，发出开启指令（默认 45 分钟，有流量时自动续期）；用完打开 OFF 链接关闭。
+
+#### ① 打开 ON 书签，确认开关响应
+
+截图中浏览器打开了开关服务的 `/on` 链接，返回 JSON。`state` 为 `on` 表示开关已设为开启，`valid_minutes` 为本次有效分钟数，`expires_at` 为到期时间。
+
+![开关服务：ON 链接返回开启状态和有效时间](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step08.png)
+
+> ON/OFF 链接包含控制密钥，持有链接的人可以控制你的隧道启停。请像密码一样保管，不要发布完整链接、二维码或未脱敏的截图。文档图片已遮盖密钥。
+
+#### ② 回到状态页，等待本地隧道启动
+
+在“状态”页查看 Cloudflare 侧开关、本地隧道进程、开关控制进程等信息，也可以使用页面上的“开启隧道”和“关闭隧道”按钮。
+
+![HomeTunnel：检查开关状态、剩余时间与本地进程](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step08-sub1.png)
+
+**注意这张截图中的状态差异**：Cloudflare 侧开关已显示“开启”、剩余 44 分钟，但本地“内网穿透隧道进程”仍显示“已停止”。它只表明开关指令已经生效，不能单凭这一张图判断本地隧道已经启动。先等待一个轮询周期并刷新；如果仍未运行，请按下方常见问题检查。开关响应成功与内网服务真正可访问是两项不同的验证。
+
+#### ③ 从外网访问接入规则中的公网入口
+
+等隧道进程运行后，在外网浏览器打开接入规则对应的公网域名。最后一张截图显示，通过 `vmhost` 子域名打开了 VMware ESXi 登录页，对应前面配置的内网 HTTPS 服务。
+
+![访问验证：通过公网子域名打开内网服务登录页](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/Step08-sub2.png)
+
+这张图展示了目标服务登录页已经打开，但不代表绕过了服务本身的认证。实际验收时，建议用手机移动数据等外网环境测试，并在用完后打开 OFF 书签，确认隧道关闭。
 
 即使忘记关闭，隧道也会在到达最大 TTL 或本地硬熔断时间后自动熄灭，避免内网长期暴露。
 
