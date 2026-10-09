@@ -27,11 +27,12 @@
 ## 玩转HomeLede
 
 * 优雅回家
-	* [Home Connect 零配置回家](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-HomeConnect%E5%9B%9E%E5%AE%B6)
-        * [Windows 11 连接 HomeConnect](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E5%85%B3%E4%BA%8EWindows11-%E6%97%A0%E6%B3%95%E4%BD%BF%E7%94%A8HomeConnect%E8%BF%9E%E6%8E%A5%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
+	* [HomeVPN 全终端解决方案](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-HomeVPN%E5%9B%9E%E5%AE%B6)
 	* [SSH 优雅回家](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-SSH%E4%BC%98%E9%9B%85%E5%9B%9E%E5%AE%B6)
+	* [Home Connect 零配置回家(2024专属)](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-HomeConnect%E5%9B%9E%E5%AE%B6)
+        * [Windows 11 连接 HomeConnect](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E5%85%B3%E4%BA%8EWindows11-%E6%97%A0%E6%B3%95%E4%BD%BF%E7%94%A8HomeConnect%E8%BF%9E%E6%8E%A5%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 	* [IPSec VPN全终端回家](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8IPSecVPN%E5%AE%9E%E7%8E%B0%E5%A4%9A%E7%AB%AF%E6%8E%A5%E5%85%A5%E5%AE%B6%E5%BA%AD%E7%BD%91%E7%BB%9C)
-	* [HomeVPN IKEv2 回家](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-HomeVPN%E5%9B%9E%E5%AE%B6)
+
 * 分流旅游
 	* [Passwall2配置参考](https://github.com/xiaoqingfengATGH/HomeLede/wiki/Passwall2-%E9%85%8D%E7%BD%AE%E7%A4%BA%E4%BE%8B)
 	* [Clash快开指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BF%AB%E9%80%9FClash%E5%BC%80%E5%90%AF%E8%AF%B4%E6%98%8E)
