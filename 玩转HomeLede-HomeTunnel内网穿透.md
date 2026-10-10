@@ -216,6 +216,29 @@ HomeTunnel 是 HomeLede 基于 Cloudflare Tunnel 提供的内网穿透方案，�
 - **自动续期**：检测到真实流量时自动延长 TTL。
 - **硬熔断**：本地强制关闭时间，用于防止忘记关隧道或开关服务不可达时长期暴露。
 
+### 连接缓慢或断流：尝试切换边缘协议
+
+“边缘协议”控制的是 **路由器上的 cloudflared 与 Cloudflare 边缘节点之间的连接**，不是浏览器访问公网域名的协议，也不是接入规则中的内网 HTTP/HTTPS 服务协议。
+
+HomeTunnel 默认选择 `auto`：cloudflared 优先使用基于 UDP 的 **QUIC（UDP 7844）**，无法建立 UDP 连接时会回退到基于 TCP 的 **HTTP/2（TCP 7844）**。但 UDP 能连接不代表连接质量良好，不能依赖自动回退来解决所有丢包、限速或间歇性断流问题。
+
+在中国境内部分运营商线路中，UDP 流量可能受到 QoS、限速或丢包等因素影响。移动、电信部分线路的实测曾出现隧道响应缓慢、断流的现象；如果内网服务本身访问正常，而隧道访问不稳定，可以尝试将边缘协议改为 `http2`，再比较切换前后的响应速度与稳定性。**改善程度取决于具体地区、线路和时段，不能仅凭运营商名称判断，也不能把所有连接故障都归因于 UDP QoS。**
+
+#### 如何设置与生效
+
+1. **按需启停模式**：先使用 OFF 书签或“状态”页的“关闭隧道”按钮关闭隧道，等待状态页确认 Cloudflare 侧开关为关闭、本地内网穿透隧道进程已停止。不要只手动停止本地进程，否则远端开关仍为 ON 时，开关控制进程可能再次拉起隧道。**无需停止开关控制进程，也无需取消勾选“启用”。**
+2. 进入 **服务 → HomeTunnel → 设置**，找到 **边缘协议**，将 `auto` 或 `quic` 改为 **`http2`**，点击 **保存并应用**。
+3. 等待应用完成，回到“状态”页确认仍处于关闭状态，再使用 ON 书签或“开启隧道”按钮开启。新启动的 cloudflared 会读取保存后的协议设置。
+4. 从外网访问已配置的服务，比较响应速度与连接稳定性；需要核对实际连接协议时，可在路由器系统日志中查看 cloudflared 成功注册连接时的 `protocol=http2` 信息。
+
+![HomeTunnel：在设置中将边缘协议切换为 http2，并保存应用](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/assets/hometunnel/HOMELEDE-设置-LuCI-10-10-2026_11_59_PM.png)
+
+> **生效与中断提示**：协议是 cloudflared 启动参数，不能在现有连接上无缝热切换。先关闭再修改是避免打断正在使用的会话的推荐流程，并非界面只允许关闭时修改。当前服务的 reload 会执行 stop/start，保存并应用可能触发数据面短暂启动，应以应用后的实际状态为准；不要把 OFF 理解成配置应用期间绝不会启动进程的保证。“始终开启”模式不受远端 ON/OFF 控制，保存并应用会重启隧道，应在可接受连接中断时操作。仅点击“保存”不能视为运行中的隧道已经切换协议。
+
+> **免费服务的可用性边界**：HomeTunnel 使用的 Cloudflare 免费套餐不提供 SLA（服务等级协议）或持续可用性保证，仍可能出现不可预期的中断。切换 HTTP/2 可以帮助规避部分 UDP 链路问题，但不能解决 Cloudflare 服务侧故障、维护或其他上游网络问题；这类中断不是调整 HomeLede 侧连接参数就能保证消除的。不要将免费隧道视为有可用性承诺的关键业务专线。
+
+参考：[Cloudflare 协议参数说明](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/configure-tunnels/run-parameters/#protocol)、[隧道连接端口说明](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/configure-tunnels/tunnel-with-firewall/)、[Cloudflare Access 套餐与可用性说明](https://www.cloudflare.com/zero-trust/products/access/)。
+
 ### 常见问题
 
 **向导卡住或授权失败**
