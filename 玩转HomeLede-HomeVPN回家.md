@@ -14,7 +14,7 @@ HomeVPN 是一条真正的 VPN 隧道，连接后你的设备就像直接在家�
 1. **公网可达的地址**：IPv4 公网 IP、IPv6 公网地址，或 DDNS 域名指向该地址。
 2. **端口可达**：UDP 500、UDP 4500，以及 ESP 协议需要从互联网可达到运行 HomeVPN 的路由器。
 3. **证书**：
-   - **ACME（推荐）**：在“服务 → Let's Encrypt”中用 DNS-01 申请好域名证书，然后在 HomeVPN 中选择 ACME 模式。iPhone/iPad 兼容性最好，申请时请选择 RSA 密钥长度。
+   - **ACME（推荐）**：在“服务 → ACME 证书”（HomeACME）中用 DNS-01 申请好域名证书，然后在 HomeVPN 中选择 ACME 模式。iPhone/iPad 兼容性最好，申请时请选择 RSA 密钥长度。
    - **自签名**：HomeVPN 自动生成 CA 和服务器证书，但客户端需要手动信任 CA。
    - **导入**：上传自己的 PEM 格式服务器证书、私钥和 CA。
 
@@ -32,6 +32,76 @@ HomeVPN 是一条真正的 VPN 隧道，连接后你的设备就像直接在家�
 - **Server settings**：服务器地址、证书模式、ACME/自签名/导入配置。
 - **EAP accounts**：添加/删除用户、下载客户端配置、设置固定 IP。
 - **Manual client setup**：手动下载 CA、手动配置 IKEv2。
+
+### 先用 HomeACME 申请证书，再接入 HomeVPN
+
+HomeACME 负责向证书颁发机构申请和续期证书；HomeVPN 负责选择本地证书并部署到 VPN 服务。**“证书已签发”“找到候选证书”和“VPN 已部署证书”是三个不同的状态**，需要逐步确认。
+
+> 本文配图来自一台已经配置好的旁路由。真实域名、IP 地址、账号、邮箱、DNS API 凭证和证书指纹已脱敏；文字中的 `vpn.example.com`、`192.168.1.200` 等均为示例，不是截图实例的真实配置。截图仅用于说明界面，不是重新申请证书的操作记录。
+
+#### 1. 准备域名和 DNS API 凭证
+
+- 准备一个自己控制的域名，例如 `vpn.example.com`。HomeVPN 使用单一域名证书，不要填写 `*.example.com`。
+- 选择 **DNS-01 DNS 质询验证**，由 DNS 服务商 API 创建验证用的 TXT 记录。此方式申请证书不需要开放 HTTP 的 80 端口，也不要求申请时域名解析到路由器。
+- **连接 VPN 时仍必须公网可达**：为该域名设置正确的 A/AAAA 记录，动态公网地址配合 DDNS 更新，并按部署方式放行 IKEv2 流量。DNS-01 能签发证书，不等于 VPN 已能从公网连接。
+- 在 DNS 服务商控制台获取对应 API 凭证，尽可能限制到所需域名及 DNS 修改权限。凭证是秘密，不要贴到文章、日志或截图中。
+
+#### 2. 在 HomeACME 添加证书配置
+
+进入 **服务 → ACME 证书**，填写全局电子邮件账号，再在“证书配置”中点击“添加”（已有配置则点击“编辑”）。
+
+在 **常规设置** 中：
+
+1. 勾选“启用”。
+2. 验证方式选择 **DNS-01 DNS 质询验证**。
+3. 域名填写 `vpn.example.com`，与之后 HomeVPN 的服务器地址保持一致。
+
+![HomeACME 常规设置：启用 DNS-01 并填写域名](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/images/homevpn/05-homeacme-certificate-settings.png)
+
+在 **DNS 质询验证** 中：
+
+1. 选择管理该域名的 DNS API。图中使用 DNSPod.cn；其他服务商应按对应 API 的文档配置。
+2. 填写所选 API 要求的凭证变量。使用通用凭证输入时采用 `KEY=VALUE` 格式；DNSPod.cn 示例变量名为 `DP_Id` 和 `DP_Key`，实际值从 DNS 服务商获取。若界面提供专用凭证字段，按字段提示填写即可。
+3. 通常不需要填写“质询别名”和“域名别名”；只有确实使用验证委托/别名时再配置。
+
+![HomeACME DNS 验证：选择服务商并填写 API 凭证（值已脱敏）](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/images/homevpn/06-homeacme-dns-validation.png)
+
+在 **高级设置** 中：
+
+- 密钥长度选择 **RSA 2048 位**或其他受支持的 RSA 长度，优先保证 iPhone/iPad 的兼容性。不要把已存在的 ECC 证书误当成 RSA 证书。
+- 使用默认 Let's Encrypt，除非明确需要其他 ACME 服务。
+- **不要勾选“使用临时服务器”**作为正式 VPN 证书；该选项获取的是测试证书，不受正常客户端信任。
+
+![HomeACME 高级设置：RSA 密钥与正式签发环境](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/images/homevpn/07-homeacme-rsa-settings.png)
+
+保存证书条目，再点击页面的“保存并应用”。等待申请完成，通过 **日志视图**查看进度；失败时重点检查 API 权限、凭证格式、DNS 传播和路由器时间，不要连续反复申请而触发 CA 限流。
+
+#### 3. 确认证书已成功签发
+
+在 HomeACME 的 **证书实例**中确认：
+
+- SAN 包含 `vpn.example.com`。
+- 公钥类型为所需的 **RSA**，证书在有效期内。
+- 完整链文件、私钥文件均存在。
+
+![HomeACME 已签发证书：区分 ECC 与 RSA，以及证书文件和导出入口](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/images/homevpn/08-homeacme-issued-certificates.png)
+
+同一个域名可能同时存在 ECC 和 RSA 两套证书。页面中的“导出入口”只是文件系统别名，**不表示 HomeVPN 正在使用该证书**；RSA 行的导出入口显示“—”也不等于 RSA 证书没有签发，需结合完整链和私钥文件状态判断。
+
+#### 4. 在 HomeVPN 接入证书
+
+进入 **VPN → HomeVPN → 服务器设置**：
+
+1. “服务器地址（DDNS/IP）”填写 `vpn.example.com`。
+2. “证书模式”选择 **ACME / Let's Encrypt**。
+3. “ACME 域名”填写相同域名，点击 **重新检查**。
+4. 如同域名同时有 RSA/ECC，明确选择 **RSA（推荐 iPhone 使用）**。HomeVPN 会依次查找 `/etc/acme` 和 `/etc/ssl/acme` 的本地证书。
+5. 确认提示找到本地证书，点击 **保存并应用**完成检查和部署。
+6. 查看 **当前已部署证书**：来源为 ACME，SAN 与服务器地址完全匹配，证书在有效期内，私钥与证书匹配；再确认服务器状态正常。
+
+![HomeVPN 接入 ACME：候选证书检测与当前已部署证书分开确认](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/images/homevpn/03-acme-in-homevpn.png)
+
+> “已找到本地证书”只表示候选证书可用，不表示已经部署。签发或续期后，要以 HomeVPN 的“当前已部署证书”及服务状态为准，不能仅凭 HomeACME 的有效期判断 VPN 已切换到新证书。
 
 ### 主路由部署
 
@@ -72,6 +142,8 @@ HomeLede 作为主路由时，配置最简单，所有功能都能直接使用�
 
 ACME 模式下通常无需安装 CA；自签名模式需要在客户端信任 CA。
 
+![EAP 账户：按设备建立账号并下载客户端配置](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/images/homevpn/04-eap-accounts.png)
+
 #### 4. 开启服务
 
 点击“Enable HomeVPN”，确认 Server status 中：
@@ -81,7 +153,9 @@ ACME 模式下通常无需安装 CA；自签名模式需要在客户端信任 CA
 - Certificate SAN matches server address
 - Connection loaded in charon
 
-全部通过后即可从外网连接。
+全部通过后，再使用移动网络或其他外部网络测试连接。本机状态正常不等于公网端口一定可达。
+
+![HomeVPN 服务器状态：服务、证书、监听及连接配置检查](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/images/homevpn/01-server-status.png)
 
 ### 旁路由部署
 
@@ -138,7 +212,11 @@ HomeVPN 服务运行在旁路由上，但旁路由通常不是家庭网络的默
   - Pool end: `192.168.1.220`
 - 确保主路由的 DHCP 分配范围不覆盖 `192.168.1.200` ~ `192.168.1.220`。
 
-保存并应用。
+点击 **应用VPN客户端IP分配模式**。该操作与“服务器设置”里的“保存并应用”分开；应用时会重新预检查地址池并加载配置。
+
+![旁路由地址池：选择局域网子网地址池与 ARP 代理](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/images/homevpn/02-side-router-ip-pool.png)
+
+> 配图实例当前选择“全部 IPv4 流量（全隧道）”，不代表旁路由必须使用全隧道。只需要访问家庭设备时，可按需选择“仅家庭局域网（分流）”。图中地址已脱敏，请按自己的 LAN 网段填写。
 
 > 旁路由模式下不要选 DHCP 模式，除非你已经把旁路由配置成 LAN 的主 DHCP 服务器，并停用了主路由 DHCP。
 
