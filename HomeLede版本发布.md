@@ -3,7 +3,7 @@
 
 ## 主版本：适用于x86_64软路由
 
-+ 正式发布（Release）：v2026.10.01 （内核v6.18.55）
++ 正式发布（Release）：v2026.10.18
 + 开发阶段性版本（Snapshot）：N/A
 
 ## 下载位置
@@ -20,6 +20,10 @@ N/A
 
 ### 正式版本
 
+
+**HomeLede v2026.10.18**
+
+百度网盘：[下载固件](https://pan.baidu.com/s/1I3wE4ZMiYBhaQaLeFblbsA?pwd=xd35)，提取码：`xd35`
 
 **HomeLede2026.10.01** (内核：6.18.55)
 
