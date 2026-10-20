@@ -32,6 +32,15 @@ HomeLede是一款面向家庭使用场景设计，稳定，可靠，简单易用
 + 提供Aria2下载工具（远程或者本地下载普通链接，磁力链，BT等全部主流格式，挂载NAS后可直接下载到NAS）
 + 提供暗黑风格的原创主题infinityfreedom及infinityfreedom-ng
 
+## HomePublish：家庭服务直连发布
+
+把家里的 NAS、相册、网站或一台 SSH 主机通过选定端口发布到外网，支持 IPv4、IPv6，以及 HTTPS／HTTP／SSH 同端口复用。需要家庭入口具备相应的公网访问条件，不是绕过运营商大内网的中继服务。
+
+- [HomePublish 使用手册与场景说明](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-家庭服务直连发布)
+- [主路由配置：发布第一个家庭服务](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-主路由配置)
+- [从路由与旁路由配置：光猫、主路由和 Homelede 怎样接](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-从路由与旁路由配置)
+- [日常管理与故障排查](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-日常管理与故障排查)
+
 ## 固件最新版本 
 [v2026.10.18](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83)
 
