@@ -1,0 +1,482 @@
+[
+  {
+    "source": "01-main-router.md",
+    "decision": "superseded-by-canonical-wiki-pages",
+    "canonical": null,
+    "sha256": "410b38238b9d0cd75e0031c27f446c42c6f7a71289ba575eefa4cbf310b26359"
+  },
+  {
+    "source": "02-secondary-router.md",
+    "decision": "superseded-by-canonical-wiki-pages",
+    "canonical": null,
+    "sha256": "85c22b5ea82bc66bbbd28883b7489240f2ad8ae370d58b75e5eb1af2ab768d45"
+  },
+  {
+    "source": "03-operations-and-faq.md",
+    "decision": "superseded-by-canonical-wiki-pages",
+    "canonical": null,
+    "sha256": "f50b47a545a34a76312357ba7075a801586eddbbe8425a1f9118c52c9790d107"
+  },
+  {
+    "source": "04-network-paths.md",
+    "decision": "superseded-topology-draft",
+    "canonical": null,
+    "sha256": "d8025e346aee2fb33e0242afd405764938ca9eeab3d565beacca895e183279d8"
+  },
+  {
+    "source": "build_manual.py",
+    "decision": "replace-with-canonical-page-builder",
+    "canonical": null,
+    "sha256": "a4fe1f3dc231ca0565d363ea0f3493f8ae794d05ead24ea1bf1cff8e064655bd"
+  },
+  {
+    "source": "diagrams/01-reachability.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "a36dabcd17b69bf9c5e4d3303937a59982547e4bede596c90c19e2debad6e430"
+  },
+  {
+    "source": "diagrams/01-reachability.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "c01a2680d3ced4719a629a0ca545a507ca9c6ad9770763d75e230fb09983701d"
+  },
+  {
+    "source": "diagrams/02-main-router.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "94c9d289ab52e26a02c7fc36e1f61bb23986e29dc06da224f24b1397eb18823f"
+  },
+  {
+    "source": "diagrams/02-main-router.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "9815fd9bed0bf42ad5cae108e148a0eaa1ed8a1a4b8c361d4a5399cb5dc283f0"
+  },
+  {
+    "source": "diagrams/03-secondary-router.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "e63625e7b9f7ab3f516993ae68b083cb3bf063b0592ce8d4ebc95d0ab4531cdf"
+  },
+  {
+    "source": "diagrams/03-secondary-router.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "75cf1e0f642d7285ffec8f90fbdb0c469dc1f407153ddb95c8b7a8bb2c6012fc"
+  },
+  {
+    "source": "diagrams/HomePublish-外网回家链路图.html",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "89719484585cca79b94e2dbe2f964887d1b68d93afda9b9cd2afd1b01d43edf0"
+  },
+  {
+    "source": "diagrams-v2/01-bridge-homelede.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "a88468a92b915c0be5eabdb6bc6cc4def2ee945d2b138c07aa7c14e79cf0efde"
+  },
+  {
+    "source": "diagrams-v2/01-bridge-homelede.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "594141c6b06cae5ffb4991b6f0c5c608e63b8cfef6423882bdfaf9e1c03b6a31"
+  },
+  {
+    "source": "diagrams-v2/02-ont-dial.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "217650cea31e53a6d078543d7f199a1e9f3dce45daf9d843818e52af21d2076c"
+  },
+  {
+    "source": "diagrams-v2/02-ont-dial.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "263285795d4d70b1229f5c006767b6f3010e659f5a31af215bc080159cfd82ed"
+  },
+  {
+    "source": "diagrams-v2/03-other-main.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "67a04775eecd6baf4ed9d5dfdc098ae02c7f8c7d2a78e14240f8b924eb9a7067"
+  },
+  {
+    "source": "diagrams-v2/03-other-main.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "f04e940b77be115ab8af1f4dd3e4da9d29625f2157ea9096c242f55617d3970d"
+  },
+  {
+    "source": "diagrams-v2/04-double-nat.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "55d71741c5fda61e7305566356fd2bdbc07f201fb7a63eb6cbc290c37b8bb7f3"
+  },
+  {
+    "source": "diagrams-v2/04-double-nat.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "515935618ee71a6b93f38b3e062530e3199535191b730313e43335003347abd5"
+  },
+  {
+    "source": "diagrams-v2/05-lan-side.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "6532322cd328675d4ee7c5c38d2ca721b24f8997dd7f88d0aac2ae2da73a016a"
+  },
+  {
+    "source": "diagrams-v2/05-lan-side.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "57114aacb3538e27934a842da8928ddc2722e2f633e1b4fe1fcd407b7ec2607e"
+  },
+  {
+    "source": "diagrams-v2/build_diagrams.py",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "70e0930eb9bac528d1aa5fc8397851fd24e4ca165a5d02bfdc9412b5abcd8747"
+  },
+  {
+    "source": "diagrams-v2/HomePublish-具体设备链路图-V2.html",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "1218162125038c7ee2005c16d9036f00e6a9350865347dbcc6e9eb2ccf7e0655"
+  },
+  {
+    "source": "diagrams-v3/01-bridge-homelede.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "f0b7844a364e006af3c468310125d947fd46525718fa5b18c888826adfbd3268"
+  },
+  {
+    "source": "diagrams-v3/01-bridge-homelede.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "afbbb5e10072d8eee271dac8301bb5f03e34efd91ddb6a7763e6186e07c0febc"
+  },
+  {
+    "source": "diagrams-v3/02-ont-dial.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "f4231a2c809b24e0b2499f5cfa7f9ace228ca2d0ec9f99973b8eee1826e877de"
+  },
+  {
+    "source": "diagrams-v3/02-ont-dial.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "9c8fa858c2d9b6358db7e6a5078873274a866735f7f16264a8ac03f0eabf9af0"
+  },
+  {
+    "source": "diagrams-v3/03-other-main.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "b2a38b5a220265f949c17da442315f7e76c553a58a2ca9fd1b03e9831e13f0ae"
+  },
+  {
+    "source": "diagrams-v3/03-other-main.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "33cacf0df3bfa7ffb4550c352b3f7b67318e3d55d95bce4b6a66d01049cb5097"
+  },
+  {
+    "source": "diagrams-v3/04-double-nat.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "6f11cfbf05eabe1838f676474c181db5e6e5773be47cacaf045c765692918dbf"
+  },
+  {
+    "source": "diagrams-v3/04-double-nat.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "cf0840511939f1abbcd538a9f404bfbf50216a52e6271b87df631dabc2091646"
+  },
+  {
+    "source": "diagrams-v3/05-lan-side.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "c5d855cfd687a7d233b913d5371f56014361902069bb6050bf9abd3094f95b10"
+  },
+  {
+    "source": "diagrams-v3/05-lan-side.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "216c96aaf2a5c74ff2d4d82b8042408a17027e053efc1b52dae31001f8d7f412"
+  },
+  {
+    "source": "diagrams-v3/build_diagrams.py",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "91a4fc8dfc01f0fc21626393b8c1faac62e280922c64ba25c7cbd290d7137ffd"
+  },
+  {
+    "source": "diagrams-v3/HomePublish-具体设备链路图-V3.html",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "b308e77cb25175b2d82eac97b0e9759cdf6a431d4013abf441fe083c3365e8f9"
+  },
+  {
+    "source": "diagrams-v4/01-bridge-homelede.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "23e87eb49574a281267fd42d85e6366f751ba8a14559f325625a92c018e96b3c"
+  },
+  {
+    "source": "diagrams-v4/01-bridge-homelede.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "d930e467c9e9bab5eed3d8b2810e0e46240d2171156ca9decd00265ff4c84efc"
+  },
+  {
+    "source": "diagrams-v4/02-ont-dial.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "3bcc6087479c00acf89209e6d69ad59ae910ca3f7b3a583bab4701414d0705a4"
+  },
+  {
+    "source": "diagrams-v4/02-ont-dial.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "87896e1274373a7688548e5b9cdf64df96b7a4f480ab89c69bd13a1eceeb4b9c"
+  },
+  {
+    "source": "diagrams-v4/03-other-main.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "1190749ccb77ac20464b55ddf681e7ec3346cc267ab4d69c590541d96511d9ed"
+  },
+  {
+    "source": "diagrams-v4/03-other-main.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "3e5488089d5fef0bb769ae23ae5493f71905b6a674d548ce18c4a1490d2c013c"
+  },
+  {
+    "source": "diagrams-v4/04-double-nat.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "4f95beb5c95eb54d9426d72f5ded27f52a2f4c340fb3cbf880f8444a98bb1c0e"
+  },
+  {
+    "source": "diagrams-v4/04-double-nat.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "8fb7aadf6ed7143b80140f4f02c3902babe9956a5279c0ea695a4db8e4b681cf"
+  },
+  {
+    "source": "diagrams-v4/05-lan-side.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "38d6ac3dbcae9097bd66b4ceba2e64f79e436c786c4184fb1e37bf39734751be"
+  },
+  {
+    "source": "diagrams-v4/05-lan-side.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "3a3027de8e12d6708316b0a72a5d810522c6d9c3e06a99bff9357d7c32ae3c59"
+  },
+  {
+    "source": "diagrams-v4/build_diagrams.py",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "5150239e6913a5aede02e6e36028756e107109af1a8568a25e4e22f48427dd60"
+  },
+  {
+    "source": "diagrams-v4/HomePublish-具体设备链路图-V4.html",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "df264a94d0cd57422740d6fc423054560bae934b28e333a624816b7bb89a61be"
+  },
+  {
+    "source": "diagrams-v5/01-bridge-homelede.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "fa637bcb5c46e8fac5acbf06d3fb945d260d4b18d19fb12d88b723ef7302aa21"
+  },
+  {
+    "source": "diagrams-v5/01-bridge-homelede.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "3c65aa5ab771b2d4d0e8ffb3eb6ab7e86bb3cd442163217d2c5b8f655147f728"
+  },
+  {
+    "source": "diagrams-v5/02-ont-dial.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "180ec564204036ad7f463dfec6d7f8214396ece66a3d690051bf2949cd6f3576"
+  },
+  {
+    "source": "diagrams-v5/02-ont-dial.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "0a774cd8bf82e0c59e63dcba034d9e7dc9d7ac85c042d022bd0a7f806aab8a28"
+  },
+  {
+    "source": "diagrams-v5/03-other-main.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "7dcd411707fc8bb197ed0646db71ad0810bb01487389efec2150201b014e0107"
+  },
+  {
+    "source": "diagrams-v5/03-other-main.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "fc91af7b4633c2a6d322350602d287605f85a4fcc2864dadff34d7e8e1bb6a51"
+  },
+  {
+    "source": "diagrams-v5/04-double-nat.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "30e9fa94b1151792debfc01f69209b93e6a657116a4f502f4a121022c0393b7b"
+  },
+  {
+    "source": "diagrams-v5/04-double-nat.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "86dd7b479d7c8c2e6963005cd964509789e30040cabcec60c5a16d4ea61670a9"
+  },
+  {
+    "source": "diagrams-v5/05-lan-side.png",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "7abe39de7f6582732cc3b786a611a4bfee15ac5ebc1c1dd3ba97c6709e0434fa"
+  },
+  {
+    "source": "diagrams-v5/05-lan-side.svg",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "bc2b8fed9583a20c102586e471dd6385310e664419d6979aca1a6c0c50d711d5"
+  },
+  {
+    "source": "diagrams-v5/build_diagrams.py",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "3ddd82d48db814c47085c2e452841aa92efc1f86119895ab4bc3b6c086738bf7"
+  },
+  {
+    "source": "diagrams-v5/HomePublish-具体设备链路图-V5.html",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "907c470d2691ab7927194b566ceeab9cfa52516bd64a8484eeef94b98652d3cc"
+  },
+  {
+    "source": "diagrams-v6/01-bridge-homelede.png",
+    "decision": "already-published",
+    "canonical": "images/homepublish/topology/01-bridge-homelede.png",
+    "sha256": "6b9a817d0a02ee549f2dfe383c318596179e0c1b23fc76f178fc34ceb8b39005"
+  },
+  {
+    "source": "diagrams-v6/01-bridge-homelede.svg",
+    "decision": "keep-editable-source",
+    "canonical": "maintenance/homepublish/topology-source/01-bridge-homelede.svg",
+    "sha256": "7e1250413e0638e350b7c4e3c64a10a5b1690ca773b34a45711089a4344fb001"
+  },
+  {
+    "source": "diagrams-v6/02-ont-dial.png",
+    "decision": "already-published",
+    "canonical": "images/homepublish/topology/02-ont-dial.png",
+    "sha256": "d32c71f78fc2ee3105de4520b856110729f21bffd7353c5726499b1158ef3484"
+  },
+  {
+    "source": "diagrams-v6/02-ont-dial.svg",
+    "decision": "keep-editable-source",
+    "canonical": "maintenance/homepublish/topology-source/02-ont-dial.svg",
+    "sha256": "855ef5c955a753701f6c9b2aa6d517ea1cfbcab846bf4c97c8e55b4d2508c8fa"
+  },
+  {
+    "source": "diagrams-v6/03-other-main.png",
+    "decision": "already-published",
+    "canonical": "images/homepublish/topology/03-other-main.png",
+    "sha256": "6c69f023526fc1a9fa49fbe68761974144e66998d682045747821ea55783d00e"
+  },
+  {
+    "source": "diagrams-v6/03-other-main.svg",
+    "decision": "keep-editable-source",
+    "canonical": "maintenance/homepublish/topology-source/03-other-main.svg",
+    "sha256": "864a0b7715dd5210fc33b40ea76ebf4a965bdc7101c86b593035aba5c4d68a70"
+  },
+  {
+    "source": "diagrams-v6/04-double-nat.png",
+    "decision": "already-published",
+    "canonical": "images/homepublish/topology/04-double-nat.png",
+    "sha256": "3016d56f31f5fadc0ccd5c2bb1acb57eff6a88ffe6f6dfbc64d94b0aa4f86232"
+  },
+  {
+    "source": "diagrams-v6/04-double-nat.svg",
+    "decision": "keep-editable-source",
+    "canonical": "maintenance/homepublish/topology-source/04-double-nat.svg",
+    "sha256": "2379193d8a732730515aea3b202562456d1f720b3db4446a0a5ac4e3e9339de3"
+  },
+  {
+    "source": "diagrams-v6/05-lan-side.png",
+    "decision": "already-published",
+    "canonical": "images/homepublish/topology/05-lan-side.png",
+    "sha256": "652c38eab6e50122e33acc0db418a140753834f17928aae40e7faa9619f955eb"
+  },
+  {
+    "source": "diagrams-v6/05-lan-side.svg",
+    "decision": "keep-editable-source",
+    "canonical": "maintenance/homepublish/topology-source/05-lan-side.svg",
+    "sha256": "76c6ce3b6163b727dae40a366fe074d6dbdb48e81174ea0322fcf7aae9e300f2"
+  },
+  {
+    "source": "diagrams-v6/HomePublish-具体设备链路图-V6.html",
+    "decision": "exclude-superseded-or-derived",
+    "canonical": null,
+    "sha256": "bdc485c76a1679185d351c3a1812201da84adcdb5d043cde57a3af2207bd9bf1"
+  },
+  {
+    "source": "images/01-overview.png",
+    "decision": "already-published",
+    "canonical": "images/homepublish/screenshots/01-overview.png",
+    "sha256": "eb23a10557e6965a8766c768348671255b34c381b357596b21be0aafa04d70c5"
+  },
+  {
+    "source": "images/02-settings.png",
+    "decision": "already-published",
+    "canonical": "images/homepublish/screenshots/02-settings.png",
+    "sha256": "af722d846863cbc2c7529680e5c5ea3cdeeef08acecfea8112b3d16642b0ad23"
+  },
+  {
+    "source": "images/03-services.png",
+    "decision": "already-published",
+    "canonical": "images/homepublish/screenshots/03-services.png",
+    "sha256": "f14b3b79258c3581a49e56cb66208cb8cf4e65b2131754cf72aadcbbac5d755e"
+  },
+  {
+    "source": "images/04-service-basic.png",
+    "decision": "already-published",
+    "canonical": "images/homepublish/screenshots/04-service-basic.png",
+    "sha256": "7fb90368f5f7ce18f1e631a6aebd87e22c8262eeea82743d419d64a9d9b6b08a"
+  },
+  {
+    "source": "images/05-service-access.png",
+    "decision": "already-published",
+    "canonical": "images/homepublish/screenshots/05-service-access.png",
+    "sha256": "b5bdb399b9353617b9fd8462f9500ffbbf36ccd1c43c1f7f7464aca7638fd2bd"
+  },
+  {
+    "source": "images/06-service-backend.png",
+    "decision": "already-published",
+    "canonical": "images/homepublish/screenshots/06-service-backend.png",
+    "sha256": "281319b827501d3d0ee643d496c032c34010794bb3f00240d8c1a327552883aa"
+  },
+  {
+    "source": "images/07-certificates.png",
+    "decision": "already-published",
+    "canonical": "images/homepublish/screenshots/07-certificates.png",
+    "sha256": "e8c3588acabb940a0442954da69fcbed47323ba6d2417933c546b37a160ec56f"
+  },
+  {
+    "source": "README.md",
+    "decision": "superseded-by-canonical-wiki-pages",
+    "canonical": null,
+    "sha256": "436fd4aaa161302bad5e675ab408b6665c662d3fa67e8ce82d91cb4c52b6f6be"
+  },
+  {
+    "source": "screenshots.json",
+    "decision": "keep-provenance",
+    "canonical": "maintenance/homepublish/screenshots.json",
+    "sha256": "381a9d3ea64a2f0f06f736c29ed3baf141fd8bca565bea79a68c53dd37068ad2"
+  }
+]

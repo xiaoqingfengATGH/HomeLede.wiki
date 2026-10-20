@@ -1,0 +1,72 @@
+[
+  {
+    "file": "images/01-overview.png",
+    "width": 1600,
+    "height": 1390,
+    "bytes": 600716,
+    "sha256": "eb23a10557e6965a8766c768348671255b34c381b357596b21be0aafa04d70c5",
+    "palette": "luminousblue-light",
+    "source": "installed LuCI page",
+    "privacy": "domain and backend values blurred for documentation"
+  },
+  {
+    "file": "images/02-settings.png",
+    "width": 1600,
+    "height": 1800,
+    "bytes": 861736,
+    "sha256": "af722d846863cbc2c7529680e5c5ea3cdeeef08acecfea8112b3d16642b0ad23",
+    "palette": "luminousblue-light",
+    "source": "installed LuCI page",
+    "privacy": "domain and backend values blurred for documentation"
+  },
+  {
+    "file": "images/03-services.png",
+    "width": 1600,
+    "height": 1100,
+    "bytes": 798203,
+    "sha256": "f14b3b79258c3581a49e56cb66208cb8cf4e65b2131754cf72aadcbbac5d755e",
+    "palette": "luminousblue-light",
+    "source": "installed LuCI page",
+    "privacy": "domain and backend values blurred for documentation"
+  },
+  {
+    "file": "images/04-service-basic.png",
+    "width": 1600,
+    "height": 1100,
+    "bytes": 473643,
+    "sha256": "7fb90368f5f7ce18f1e631a6aebd87e22c8262eeea82743d419d64a9d9b6b08a",
+    "palette": "luminousblue-light",
+    "source": "installed LuCI page",
+    "privacy": "domain and backend values blurred for documentation"
+  },
+  {
+    "file": "images/05-service-access.png",
+    "width": 1600,
+    "height": 1100,
+    "bytes": 348097,
+    "sha256": "b5bdb399b9353617b9fd8462f9500ffbbf36ccd1c43c1f7f7464aca7638fd2bd",
+    "palette": "luminousblue-light",
+    "source": "installed LuCI page",
+    "privacy": "domain and backend values blurred for documentation"
+  },
+  {
+    "file": "images/06-service-backend.png",
+    "width": 1600,
+    "height": 1100,
+    "bytes": 397169,
+    "sha256": "281319b827501d3d0ee643d496c032c34010794bb3f00240d8c1a327552883aa",
+    "palette": "luminousblue-light",
+    "source": "installed LuCI page",
+    "privacy": "domain and backend values blurred for documentation"
+  },
+  {
+    "file": "images/07-certificates.png",
+    "width": 1600,
+    "height": 1100,
+    "bytes": 829024,
+    "sha256": "e8c3588acabb940a0442954da69fcbed47323ba6d2417933c546b37a160ec56f",
+    "palette": "luminousblue-light",
+    "source": "installed LuCI page",
+    "privacy": "domain and backend values blurred for documentation"
+  }
+]

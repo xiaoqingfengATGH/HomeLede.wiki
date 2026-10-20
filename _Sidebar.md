@@ -44,6 +44,7 @@
     * [主路由配置](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-主路由配置)
     * [从路由与旁路由配置](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-从路由与旁路由配置)
     * [日常管理与排障](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-日常管理与故障排查)
+    * [文档维护与素材索引](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-文档维护与素材索引)
   * [端口转发](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91)
   * [HomeTunnel 内网穿透](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-HomeTunnel%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F)
   * [VLMCSD](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E7%8E%A9%E8%BD%ACHomeLede-VLMCSD)
