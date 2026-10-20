@@ -12,6 +12,8 @@
 2. [从路由篇：上游还有一台路由器](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-从路由与旁路由配置)
 3. [日常管理与故障排查](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-日常管理与故障排查)
 
+[视频解说](https://www.bilibili.com/video/BV17QnN6vExV/?vd_source=82eaa4c4f814e8fa72275cdd9cae4660)
+
 ## 适合哪些场景？
 
 | 你想做的事 | 建议的接入方式 | 谁提供外网 TLS 证书 |
