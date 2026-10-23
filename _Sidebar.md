@@ -34,7 +34,7 @@
 	* [IPSec VPN全终端回家](https://github.com/xiaoqingfengATGH/HomeLede/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8IPSecVPN%E5%AE%9E%E7%8E%B0%E5%A4%9A%E7%AB%AF%E6%8E%A5%E5%85%A5%E5%AE%B6%E5%BA%AD%E7%BD%91%E7%BB%9C)
 
 * 分流旅游
-	* [Passwall2配置参考](https://github.com/xiaoqingfengATGH/HomeLede/wiki/Passwall2-%E9%85%8D%E7%BD%AE%E7%A4%BA%E4%BE%8B)
+	* [Passwall2 分流配置手册](https://github.com/xiaoqingfengATGH/HomeLede/wiki/Passwall2-%E9%85%8D%E7%BD%AE%E7%A4%BA%E4%BE%8B)
 	* [Clash快开指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BF%AB%E9%80%9FClash%E5%BC%80%E5%90%AF%E8%AF%B4%E6%98%8E)
 	* [Clash不同模式下DNS的行为](https://github.com/xiaoqingfengATGH/HomeLede/wiki/Clash%E4%B8%8D%E5%90%8C%E8%BF%90%E8%A1%8C%E6%A8%A1%E5%BC%8F%E4%B8%8BDNS%E7%9A%84%E8%A1%8C%E4%B8%BA)
 * [DNS套件里有啥](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-DNS%E6%96%B9%E6%A1%88%E8%AF%B4%E6%98%8E)
