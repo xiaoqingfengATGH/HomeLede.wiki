@@ -50,7 +50,7 @@ HomeLede 是一款面向家庭使用场景设计，稳定、可靠、简单易�
 > Wiki 中仍保留旧版本教程，尤其是旧版 DNS、去广告和 HomeConnect 的说明，请先确认文章适用版本。新用户可先阅读[开箱手册](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-开箱手册)，再按需要进入相应组件教程；具体选项以当前固件界面为准。
 
 ## 固件最新版本 
-[v2026.10.18](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83)
+[v2026.10.24](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83)
 
 ## 获取版本
 

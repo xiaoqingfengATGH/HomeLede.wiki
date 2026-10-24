@@ -2,6 +2,36 @@
 
 [快速设置指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-%E5%BC%80%E7%AE%B1%E6%89%8B%E5%86%8C)
 
+### v2026.10.24
+
+基于 OpenWrt 24.10.5，内核版本6.18.55。
+
++ 主题与界面
+  - infinityfreedom-ng 主题完善标准 LuCI 多语言支持，中文翻译通过语言包提供，支持中英文切换。
+  - 优化配色及部分页面的文字对比度。
+  - 调整服务菜单顺序：ACME、HomePublish、HomeTunnel、全能推送、Docker容器管理、HomeKMS。
+
++ 状态驾驶舱
+  - HomeStatus 增加 HomeLede 固件版本标识，同时显示 OpenWrt 版本、硬件架构及内核版本。
+  - 修复版本修订号重复显示的问题，系统信息弹窗同步显示固件版本。
+  - 完善 Home 系列应用的运行状态探测，并修正探测脚本目录权限。
+
++ 家庭服务与远程接入
+  - HomePublish 完善家庭服务发布能力，支持 HTTPS／HTTP／SSH 同端口复用及 RDP 共享入口，整合 DDNS、防火墙与上游 Host 配置。
+  - 修复 HomePublish 大请求体处理及部分上游超时问题，完善控制面自愈和重启恢复。
+  - HomeVPN 修正客户端 UDP 封装设置，改善 NAT 环境下的连接兼容性。
+  - 内置 HomeKMS，替代旧版 vlmcsd 菜单入口。
+
++ 系统与构建
+  - 修复 x86 固件镜像备份 GPT 的打包问题。
+  - 完善首次启动的文件系统及自动挂载处理，默认禁用 mwan3，避免未配置时干扰网络。
+  - 集成 open-vm-tools 13.1.0，便于 VMware 虚拟化环境管理。
+  - 更新各软件源及相关组件，生成 EFI IMG、QCOW2、VDI、VHDX、VMDK 等镜像格式。
+
+> 本版使用当前的网络分流与 DNS 配置，不再沿用旧版复合 DNS、mosdns 与 AdGuardHome 组合方案。升级前建议备份配置，跨大版本升级请先阅读[配置备份还原指南](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomeLede-重刷固件-配置备份还原指南)。
+
+---
+
 > **历史版本说明**：以下为 HomeLede 2024 及之前版本的发布记录。其中的复合 DNS、AdGuardHome 去广告及账号配置描述仅适用于对应旧版；当前版本不再采用旧版复合 DNS 方案，也不再预置去广告服务。历史记录保留原样，不代表当前版本的内置功能或默认配置。
 
 ### v2024.08.03

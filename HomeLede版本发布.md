@@ -3,7 +3,7 @@
 
 ## 主版本：适用于x86_64软路由
 
-+ 正式发布（Release）：v2026.10.18
++ 正式发布（Release）：v2026.10.24
 + 开发阶段性版本（Snapshot）：N/A
 
 ## 下载位置
@@ -20,6 +20,12 @@ N/A
 
 ### 正式版本
 
+
+**HomeLede v2026.10.24**（内核：6.18.55）
+
+发布目录：`Homelede_2026.10.24`
+
+百度网盘：[下载固件](https://pan.baidu.com/s/1H2enNJ9gBltp5z9WHNYNtw?pwd=uxwh)，提取码：`uxwh`
 
 **HomeLede v2026.10.18**
 
