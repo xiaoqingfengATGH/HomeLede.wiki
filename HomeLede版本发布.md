@@ -20,22 +20,17 @@ N/A
 
 ### 正式版本
 
-
 **HomeLede v2026.10.24**（内核：6.18.55）
 
-发布目录：`Homelede_2026.10.24`
-
-百度网盘：[下载固件](https://pan.baidu.com/s/1H2enNJ9gBltp5z9WHNYNtw?pwd=uxwh)，提取码：`uxwh`
+百度网盘：https://pan.baidu.com/s/1H2enNJ9gBltp5z9WHNYNtw?pwd=uxwh，提取码：`uxwh`
 
 **HomeLede v2026.10.18**
 
-百度网盘：[下载固件](https://pan.baidu.com/s/1I3wE4ZMiYBhaQaLeFblbsA?pwd=xd35)，提取码：`xd35`
+百度网盘：https://pan.baidu.com/s/1I3wE4ZMiYBhaQaLeFblbsA?pwd=xd35，提取码：`xd35`
 
 **HomeLede2026.10.01** (内核：6.18.55)
 
-
 百度网盘：https://pan.baidu.com/s/1otQBQ1-CzRZxUVuo_cKAYg?pwd=pcej 提取码:pcej
-
 
 **HomeLede2024.08.03** (内核：6.6.40)
 
