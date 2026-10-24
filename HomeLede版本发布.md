@@ -22,11 +22,11 @@ N/A
 
 **HomeLede v2026.10.24**（内核：6.18.55）
 
-百度网盘：https://pan.baidu.com/s/1H2enNJ9gBltp5z9WHNYNtw?pwd=uxwh，提取码：`uxwh`
+百度网盘：https://pan.baidu.com/s/1H2enNJ9gBltp5z9WHNYNtw?pwd=uxwh 提取码：`uxwh`
 
 **HomeLede v2026.10.18**
 
-百度网盘：https://pan.baidu.com/s/1I3wE4ZMiYBhaQaLeFblbsA?pwd=xd35，提取码：`xd35`
+百度网盘：https://pan.baidu.com/s/1I3wE4ZMiYBhaQaLeFblbsA?pwd=xd35 提取码：`xd35`
 
 **HomeLede2026.10.01** (内核：6.18.55)
 
