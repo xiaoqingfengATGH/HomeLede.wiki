@@ -97,13 +97,13 @@ IPv6 域名记录（AAAA）应指向运行 HomePublish 的 Homelede 公网 IPv6�
 
 确认客户端使用正确域名并发送 SNI；后端本身确实是直接 TLS 协议。用裸 IP 测试不能替代域名匹配测试。STARTTLS 和 UDP 不属于这项能力。
 
-### 两个 SSH 域名却总是进同一台机器
+### SSH／RDP 无法按域名选择不同主机
 
-这是协议限制，不是 DNS 没刷新。原生 SSH 不携带用于这里分流的 HTTP Host／TLS SNI；一个共享入口只支持一个原生 SSH 目标。需要多个 SSH 目标时考虑不同的独立 TCP 端口或 VPN，并分别评估暴露风险。
+这是协议限制，不是 DNS 没刷新。原生 SSH 和 RDP 不携带用于这里分流的 HTTP Host／TLS SNI；一个共享入口各自最多支持一个 SSH 目标和一个 RDP 目标。需要多个目标时考虑不同的独立 TCP 端口或 VPN，并分别评估暴露风险。
 
 ### RDP 无法通过共享入口连接
 
-RDP 与 SSH 不按域名区分目标；共享入口只支持一条 RDP 规则，停用的规则也计入。先检查 RDP 客户端使用的是“公网入口地址:共享入口端口”，而不是直接把后端的 `3389` 当成公网端口。再核对后端 Windows 主机地址、实际 RDP TCP 端口、Windows 防火墙、上游端口转发和 HomePublish 入站区域。
+RDP 与 SSH 不按域名区分目标；共享入口只支持一条 RDP 规则，停用的规则也计入。先检查 RDP 客户端使用的是“公网入口地址:共享入口端口”，而不是直接把后端的 `3389` 当成公网端口。再核对后端 Windows 主机地址、实际 RDP TCP 端口、Windows 防火墙、上游端口转发和 HomePublish 入站区域。详细字段和 `mstsc` 示例见主路由篇“原生 SSH／RDP 共入口”。
 
 HomePublish 当前只转发 RDP TCP，不转发 RDP UDP；因此不能用 UDP 加速状态判断 TCP 发布是否配置正确。RDP 的证书、加密和账号认证由后端 RDP 服务与客户端负责，HomePublish 的入口证书不是 RDP 的配置项。
 

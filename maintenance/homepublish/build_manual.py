@@ -7,7 +7,7 @@ import base64, hashlib, html, json, re, sys, zipfile
 import markdown
 from PIL import Image
 ROOT = Path(__file__).resolve().parents[2]
-PAGES = ['HomePublish-家庭服务直连发布', 'HomePublish-主路由配置', 'HomePublish-从路由与旁路由配置', 'HomePublish-RDP远程桌面共入口', 'HomePublish-日常管理与故障排查']
+PAGES = ['HomePublish-家庭服务直连发布', 'HomePublish-主路由配置', 'HomePublish-从路由与旁路由配置', 'HomePublish-日常管理与故障排查']
 WIKI = 'https://github.com/xiaoqingfengATGH/HomeLede/wiki/'
 RAW = 'https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/'
 

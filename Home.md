@@ -24,7 +24,7 @@ HomeLede 是一款面向家庭使用场景设计，稳定、可靠、简单易�
 ### 远程回家与服务发布
 
 + 原创 **[HomeVPN 家庭 VPN](https://github.com/xiaoqingfengATGH/HomeLede/wiki/玩转HomeLede-HomeVPN回家)**，基于 strongSwan IKEv2，适合让手机、电脑接回家庭网络，访问 NAS、打印机等设备；需要可从外网访问的家庭入口。
-+ 原创 **[HomePublish 家庭服务直连发布](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-家庭服务直连发布)**，把选定的家庭网站、NAS 页面、SSH 主机或 RDP 远程桌面发布到外网。支持 IPv4、IPv6，以及 HTTPS／HTTP／SSH／RDP 同端口复用；入口端口可配置，需要相应的公网地址、路由和端口放行条件。
++ 原创 **[HomePublish 家庭服务直连发布](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-家庭服务直连发布)**，用于把家庭网站、NAS 页面和指定 TCP 服务发布到外网，支持 IPv4、IPv6；Web、SSH、RDP 可按协议复用可配置的 TCP 入口端口，SSH／RDP 各支持一个目标。需要可达的公网入口地址及相应路由和防火墙条件。
 + 原创 **[HomeTunnel 内网穿透](https://github.com/xiaoqingfengATGH/HomeLede/wiki/玩转HomeLede-HomeTunnel内网穿透)**，基于 Cloudflare Tunnel，通过路由器主动建立的出站隧道发布服务，无需家庭公网 IP 或开放入站端口；需要 Cloudflare 账号、托管域名及相应配置。
 + 原创 **[HomeRedirect 端口转发](https://github.com/xiaoqingfengATGH/HomeLede/wiki/玩转HomeLede-端口转发)**，提供 IPv4、IPv6 的 TCP／UDP 转发配置，适合明确知道目标地址和端口的使用场景，用于UDP转发等特殊场景。
 + 内置 **ddns-go**，自动检测地址并更新域名记录；

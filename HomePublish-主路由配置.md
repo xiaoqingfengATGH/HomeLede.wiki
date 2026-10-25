@@ -194,7 +194,7 @@ https://nas.example.com:8443
 
 ### 同端口多协议复用，以及多个网站共用入口
 
-HTTPS、HTTP、一个原生 SSH 目标和一个 RDP 目标可以共用同一个 TCP 入口（本篇示例为 `8443`）。这个端口可以修改；修改后同步调整访问地址、上游转发和放行规则。SSH 与 RDP 各自最多一条规则，停用的规则也计数；RDP 仅支持 TCP，不转发 RDP UDP。RDP 的完整配置见 [RDP 远程桌面共入口](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-RDP远程桌面共入口)。
+HTTPS、HTTP、符合要求的 TLS 透传、一个 SSH 目标和一个 RDP 目标可以共用同一个可配置 TCP 入口（本篇示例为 `8443`，不是固定的 `443`）。修改后同步调整访问地址、上游转发和放行规则。SSH 与 RDP 各自最多一条规则，停用的规则也计数；它们不按域名区分目标。RDP 后端通常使用 TCP `3389`，HomePublish 不转发 RDP UDP。
 
 为每个网站添加服务规则，例如 `photos.example.com` 和 `files.example.com`，分别配置后端。使用 HTTPS 反向代理时，为每个域名选择覆盖它的证书。访问时保留域名，不要用同一个裸 IP 替代。
 
@@ -204,15 +204,31 @@ HTTPS、HTTP、一个原生 SSH 目标和一个 RDP 目标可以共用同一个 
 
 客户端必须以域名连接并发送相应 SNI。普通不发送 SNI 的 TLS 客户端、先明文后升级加密的 STARTTLS、UDP 服务，不能照搬此配置。
 
-### 原生 SSH 共入口
+### 原生 SSH／RDP 共入口
 
-选择“原生 SSH 共入口”，填写一台目标主机的地址和 SSH 端口，例如 `192.168.10.30`、`22`。外部连接示例：
+选择“原生 SSH 共入口”，填写一台目标主机的地址和 SSH 端口，例如 `192.168.10.30`、`22`。SSH 客户端连接的是共享入口端口（示例 `8443`），不是后端 `22`：
 
 ```bash
 ssh -p 8443 youruser@ssh.example.com
 ```
 
 `ssh.example.com` 需要另行维护到达入口的 DNS 解析。SSH 不按 HTTP Host 或 TLS SNI 匹配域名；一个共享入口只对应一个原生 SSH 目标，换几个域名也不能区分多个目标。核对 SSH 主机指纹，优先使用密钥认证。
+
+RDP 使用相同的共享入口：在“基本设置”中选择 **RDP 远程桌面共入口**，在“后端设置”填写 Windows 主机地址和实际 RDP TCP 端口（通常为 `3389`）。不填写域名或入口证书；每个入口最多一条 RDP 规则，停用规则也计数。客户端使用 Windows 远程桌面连接：
+
+```powershell
+mstsc /v:rdp.example.com:8443
+```
+
+其中 `8443` 是 HomePublish 共享入口端口；后端 RDP 服务负责加密、证书和身份验证。此规则只转发 TCP，不转发 RDP UDP。
+
+![SSH／RDP 共入口服务类型选择](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/images/homepublish/screenshots/09-rdp-basic.png)
+
+*图：RDP 共入口选择示例。配置截图仅展示界面字段，示例值没有保存到设备。*
+
+![RDP 后端设置](https://raw.githubusercontent.com/wiki/xiaoqingfengATGH/HomeLede/images/homepublish/screenshots/08-rdp-backend.png)
+
+*图：RDP 后端地址和 TCP 端口示例；公网客户端仍连接上方的共享入口端口。*
 
 ### 独立端口 TCP 转发
 

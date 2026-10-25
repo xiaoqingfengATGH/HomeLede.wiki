@@ -10,12 +10,11 @@
 | 主路由步骤 | [主路由配置](HomePublish-主路由配置) | 修改后核对实际界面及入站区域 |
 | 上游路由与旁路由 | [从路由与旁路由配置](HomePublish-从路由与旁路由配置) | 区分 IPv4 转发与 IPv6 路由放行 |
 | 日常管理 | [日常管理与故障排查](HomePublish-日常管理与故障排查) | 说明验证边界，不把运行状态当作公网验收 |
-| RDP 远程桌面 | [RDP 远程桌面共入口](HomePublish-RDP远程桌面共入口) | 说明共享入口、后端 TCP 3389、客户端连接和边界 |
-| 实机截图 | `images/homepublish/screenshots/` | 9 张已脱敏 PNG；不重复存入维护目录 |
+| 实机截图 | `images/homepublish/screenshots/` | 9 张已脱敏 PNG；SSH／RDP 截图收录在主路由篇 |
 | 正式拓扑图片 | `images/homepublish/topology/` | 5 张最终版 PNG，已用于正文 |
 | 拓扑可编辑源 | `maintenance/homepublish/topology-source/` | 5 张对应 SVG，保留可编辑矢量结构；更改后同步导出 PNG |
 | 截图来源清单 | `maintenance/homepublish/screenshots.json` | 包含尺寸、SHA-256、配色、脱敏说明；其中 `images/文件名` 对应正式截图目录中的同名文件 |
-| 离线构建工具 | `maintenance/homepublish/build_manual.py` | 从上述五个正式页面读取正文，图片内嵌，不再维护一套草稿 |
+| 离线构建工具 | `maintenance/homepublish/build_manual.py` | 从上述四个正式页面读取正文，图片内嵌，不再维护一套草稿 |
 | 整理逐项清单 | `maintenance/homepublish/migration-inventory.json` | 原 worktree 中 80 个文件的用途、取舍及源文件 SHA-256 |
 | 整理说明 | `maintenance/homepublish/README.txt` | 来源、取舍原因、核验方式和公开边界 |
 
