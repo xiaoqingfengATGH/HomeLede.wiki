@@ -194,7 +194,7 @@ https://nas.example.com:8443
 
 ### 同端口多协议复用，以及多个网站共用入口
 
-HTTPS、HTTP 和一个原生 SSH 目标可以共用同一个 TCP 入口（本篇示例为 `8443`）。这个端口可以修改；修改后同步调整访问地址、上游转发和放行规则。
+HTTPS、HTTP、一个原生 SSH 目标和一个 RDP 目标可以共用同一个 TCP 入口（本篇示例为 `8443`）。这个端口可以修改；修改后同步调整访问地址、上游转发和放行规则。SSH 与 RDP 各自最多一条规则，停用的规则也计数；RDP 仅支持 TCP，不转发 RDP UDP。RDP 的完整配置见 [RDP 远程桌面共入口](https://github.com/xiaoqingfengATGH/HomeLede/wiki/HomePublish-RDP远程桌面共入口)。
 
 为每个网站添加服务规则，例如 `photos.example.com` 和 `files.example.com`，分别配置后端。使用 HTTPS 反向代理时，为每个域名选择覆盖它的证书。访问时保留域名，不要用同一个裸 IP 替代。
 

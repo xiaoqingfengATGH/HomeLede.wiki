@@ -68,5 +68,25 @@
     "palette": "luminousblue-light",
     "source": "installed LuCI page",
     "privacy": "domain and backend values blurred for documentation"
+  },
+  {
+    "file": "images/homepublish/screenshots/08-rdp-backend.png",
+        "width": 1600,
+        "height": 1100,
+        "bytes": 430927,
+    "sha256": "a11eca9cba3dc6f4b4e36ef4805e98396750f6d0e51ce87a8be00a69a50d76d4",
+    "palette": "luminousblue-light",
+    "source": "installed LuCI page, RDP draft configuration",
+    "privacy": "documentation-only backend example 192.168.10.30:3389"
+  },
+  {
+    "file": "images/homepublish/screenshots/09-rdp-basic.png",
+        "width": 1600,
+        "height": 1100,
+        "bytes": 365541,
+    "sha256": "a9ed1a50a106ed1b2a303e7c02e3e8321886972e1d6daefd1f4eb9af4367a03c",
+    "palette": "luminousblue-light",
+    "source": "installed LuCI page, RDP draft configuration",
+    "privacy": "documentation-only service name; no real domain or backend"
   }
 ]
