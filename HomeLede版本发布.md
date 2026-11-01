@@ -3,7 +3,7 @@
 
 ## 主版本：适用于x86_64软路由
 
-+ 正式发布（Release）：v2026.10.24
++ 正式发布（Release）：v2026.11.01
 + 开发阶段性版本（Snapshot）：N/A
 
 ## 下载位置
@@ -19,6 +19,12 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 N/A
 
 ### 正式版本
+
+**HomeLede v2026.11.01**
+
+文件：`Homelede_2026.11.01`
+
+百度网盘：https://pan.baidu.com/s/1FWh3NWidHkgqOxhoqYzrgw?pwd=dzie 提取码：`dzie`
 
 **HomeLede v2026.10.24**（内核：6.18.55）
 
