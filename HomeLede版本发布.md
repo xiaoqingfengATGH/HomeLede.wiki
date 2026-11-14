@@ -3,7 +3,7 @@
 
 ## 主版本：适用于x86_64软路由
 
-+ 正式发布（Release）：v2026.11.01
++ 正式发布（Release）：v2026.11.14
 + 开发阶段性版本（Snapshot）：N/A
 
 ## 下载位置
@@ -19,6 +19,14 @@ Google网盘：https://drive.google.com/open?id=1iUDsgh1y5qouP48V61aTsswi3IekscK
 N/A
 
 ### 正式版本
+
+> **升级提示：HomeLede 2026 版本之间支持在系统内保留配置更新。升级前建议先备份配置。此说明不适用于从 2024 及更早版本跨代升级。**
+
+**HomeLede v2026.11.14**
+
+文件：`Homelede_2026.11.14`
+
+百度网盘：https://pan.baidu.com/s/1nG07VIKq8nyaS9HxYpsvjw?pwd=cv5x 提取码：`cv5x`
 
 **HomeLede v2026.11.01**
 
